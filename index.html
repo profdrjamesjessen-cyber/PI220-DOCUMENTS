@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080e18">
+    <meta name="description" content="PI220 public documents, projects, financial records and accountability archive.">
+    <title>PI220 DOCUMENTS | Public Archive</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app-shell">
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-mark">220</div>
+            <div>
+                <div class="brand-title">PI220 DOCUMENTS</div>
+                <div class="brand-subtitle">PUBLIC RECORDS &amp; ACCOUNTABILITY ARCHIVE</div>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="archive-indicator">PUBLIC ARCHIVE</div>
+        </div>
+    </header>
+
+    <div class="workspace">
+
+        <aside class="sidebar">
+            <div class="nav-heading">ARCHIVE NAVIGATION</div>
+
+            <nav class="nav-list" aria-label="Main navigation">
+                <a class="nav-item active" href="#overview">
+                    <span class="nav-icon">◆</span>Overview
+                </a>
+                <a class="nav-item" href="#latest">
+                    <span class="nav-icon">▤</span>Latest publications
+                </a>
+                <a class="nav-item" href="#archive">
+                    <span class="nav-icon">▣</span>Document archive
+                </a>
+                <a class="nav-item" href="#projects">
+                    <span class="nav-icon">⌂</span>Projects
+                </a>
+                <a class="nav-item" href="#finance">
+                    <span class="nav-icon">◈</span>Financial records
+                </a>
+                <a class="nav-item" href="#governance">
+                    <span class="nav-icon">⚖</span>Governance
+                </a>
+                <a class="nav-item" href="#audit">
+                    <span class="nav-icon">◎</span>Audit &amp; accountability
+                </a>
+            </nav>
+
+            <div class="sidebar-note">
+                PI220 DOCUMENTS<br>
+                Independent public-records application.<br><br>
+                Public access is subject to the publication and access rules of each record.
+            </div>
+        </aside>
+
+        <main class="main-content" id="overview">
+
+            <!-- EXISTING ARCHIVE WORKSPACE -->
+
+            <div id="archiveWorkspace">
+
+                <section class="page-heading">
+                    <div>
+                        <div class="eyebrow">PARALLEL INDUSTRIES 220</div>
+                        <h1>Public Document Archive</h1>
+                        <p class="page-description">
+                            Official records, project documentation, financial disclosures and institutional accountability.
+                        </p>
+                    </div>
+
+                    <input
+                        class="search-box"
+                        id="archiveSearch"
+                        type="search"
+                        placeholder="Search registered public records..."
+                        aria-label="Search public records"
+                    >
+                </section>
+
+                <section id="latest">
+                    <div class="section-heading">
+                        <h2>LATEST PUBLICATIONS</h2>
+                        <span class="section-meta">LATEST TWO DATED PUBLIC RECORDS</span>
+                    </div>
+
+                    <div class="latest-grid" id="latestDocuments" aria-live="polite">
+                        <article class="document-card empty">
+                            <div class="document-top">
+                                <span class="document-number">PUBLICATION SLOT 01</span>
+                                <span class="document-status">LOADING REGISTER</span>
+                            </div>
+                            <h3 class="document-title">Loading public register</h3>
+                            <p class="document-description">
+                                The latest dated and approved publication will appear here.
+                            </p>
+                        </article>
+
+                        <article class="document-card empty">
+                            <div class="document-top">
+                                <span class="document-number">PUBLICATION SLOT 02</span>
+                                <span class="document-status">LOADING REGISTER</span>
+                            </div>
+                            <h3 class="document-title">Loading public register</h3>
+                            <p class="document-description">
+                                The second most recent dated publication will appear here.
+                            </p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="info-panel archive-panel" id="archive">
+
+                    <div class="section-heading">
+                        <h2>DOCUMENT ARCHIVE</h2>
+                        <span class="section-meta">REGISTERED PUBLIC DOCUMENTS</span>
+                    </div>
+
+                    <p>
+                        A searchable catalogue of records explicitly registered for public access.
+                    </p>
+
+                    <div class="archive-controls">
+                        <label class="filter-label" for="categoryFilter">
+                            DOCUMENT CATEGORY
+                        </label>
+
+                        <select
+                            id="categoryFilter"
+                            class="category-filter"
+                            aria-label="Filter by document category"
+                        >
+                            <option value="ALL">ALL CATEGORIES</option>
+                            <option value="CORPORATE">CORPORATE</option>
+                            <option value="GOVERNANCE">GOVERNANCE</option>
+                            <option value="LEGAL">LEGAL</option>
+                            <option value="PROJECTS">PROJECTS</option>
+                            <option value="ENGINEERING">ENGINEERING</option>
+                            <option value="RESEARCH">RESEARCH</option>
+                            <option value="TECHNICAL">TECHNICAL</option>
+                            <option value="FINANCIAL">FINANCIAL</option>
+                            <option value="MARITIME">MARITIME</option>
+                            <option value="HUMANITARIAN">HUMANITARIAN</option>
+                            <option value="COMMUNICATIONS">COMMUNICATIONS</option>
+                            <option value="AUDIT">AUDIT</option>
+                            <option value="HISTORICAL">HISTORICAL</option>
+                            <option value="OTHER">OTHER</option>
+                        </select>
+
+                        <button
+                            type="button"
+                            class="refresh-button"
+                            id="refreshRegistry"
+                        >
+                            REFRESH REGISTER
+                        </button>
+                    </div>
+
+                    <div class="archive-summary">
+                        <span id="archiveResultCount">Waiting for register...</span>
+                        <span id="registryUpdated">REGISTER DATE PENDING</span>
+                    </div>
+
+                    <div id="archiveDocuments" class="document-list" aria-live="polite">
+                        <article class="document-card empty">
+                            <h3 class="document-title">Loading document register</h3>
+                            <p class="document-description">
+                                Please wait while the public registry is loaded.
+                            </p>
+                        </article>
+                    </div>
+
+                    <p id="registryStatus" class="registry-message" role="status">
+                        Initializing public document register...
+                    </p>
+                </section>
+
+                <section class="lower-grid">
+
+                    <article class="info-panel" id="projects">
+                        <h3>PROJECTS &amp; INITIATIVES</h3>
+                        <p>
+                            Project records, technical documentation, proposals, progress reports and published outcomes.
+                        </p>
+                        <p class="category-count" id="projectsCount">0 public records</p>
+                        <a class="panel-link category-jump" href="#archive" data-category="PROJECTS">
+                            VIEW PROJECT RECORDS
+                        </a>
+                    </article>
+
+                    <article class="info-panel" id="finance">
+                        <h3>FINANCIAL PUBLIC RECORDS</h3>
+                        <p>
+                            Public financial reports, budgets, expenditure records, funding disclosures and audit documentation.
+                        </p>
+                        <p class="category-count" id="financeCount">0 public records</p>
+                        <a class="panel-link category-jump" href="#archive" data-category="FINANCIAL">
+                            VIEW FINANCIAL RECORDS
+                        </a>
+                    </article>
+
+                    <article class="info-panel" id="governance">
+                        <h3>GOVERNANCE &amp; DOCUMENT CONTROL</h3>
+                        <p>
+                            Policies, official communications, document approvals, publication history and revision records.
+                        </p>
+                        <p class="category-count" id="governanceCount">0 public records</p>
+                        <a class="panel-link category-jump" href="#archive" data-category="COMMUNICATIONS">
+                            VIEW COMMUNICATIONS
+                        </a>
+                    </article>
+
+                    <article class="info-panel" id="audit">
+                        <h3>AUDIT &amp; ACCOUNTABILITY</h3>
+                        <p>
+                            Traceable public records, publication dates, document references and verifiable revision history.
+                        </p>
+                        <p class="category-count" id="auditCount">0 public records</p>
+                        <a class="panel-link category-jump" href="#archive" data-category="AUDIT">
+                            VIEW AUDIT RECORDS
+                        </a>
+                    </article>
+
+                </section>
+
+            </div>
+
+            <!-- INTEGRATED MARKDOWN DOCUMENT READER -->
+
+            <section
+                id="documentReader"
+                class="document-reader"
+                aria-labelledby="readerTitle"
+                aria-hidden="true"
+                hidden
+            >
+
+                <div class="reader-toolbar">
+                    <button
+                        type="button"
+                        id="readerBack"
+                        class="reader-back-button"
+                    >
+                        BACK TO ARCHIVE
+                    </button>
+
+                    <a
+                        id="readerSourceLink"
+                        class="reader-source-link"
+                        href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        hidden
+                    >
+                        GITHUB SOURCE
+                    </a>
+                </div>
+
+                <header class="reader-header">
+                    <div class="eyebrow">PI220 PUBLIC DOCUMENT</div>
+
+                    <h1 id="readerTitle">Document title</h1>
+
+                    <p id="readerDescription" class="page-description"></p>
+
+                    <div class="reader-metadata">
+                        <span id="readerReference"></span>
+                        <span id="readerCategory"></span>
+                        <span id="readerVersion"></span>
+                        <span id="readerDate"></span>
+                    </div>
+                </header>
+
+                <div
+                    id="readerStatus"
+                    class="reader-status"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+                <article
+                    id="readerContent"
+                    class="reader-content"
+                    aria-label="Document content"
+                ></article>
+
+                <div class="reader-bottom">
+                    <button
+                        type="button"
+                        id="readerBackBottom"
+                        class="reader-back-button"
+                    >
+                        BACK TO ARCHIVE
+                    </button>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+        <span>PI220 DOCUMENTS · BUILD 001.2 · REGISTRY INTEGRATION</span>
+        <span>PROF DSc JESSE JESSEN - PROF DR SENTIENT</span>
+        <span>RESPECT · UNITY · FUTURE</span>
+        <span id="localDate">PUBLIC ARCHIVE</span>
+    </footer>
+
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/documents.js"></script>
+<script src="js/document-reader.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+{
+    "application": {
+        "name": "PI220-DOCUMENTS",
+        "build": "001.2",
+        "application_id": "APP-006",
+        "record_system": "PI220-PUBLIC-ARCHIVE",
+        "timezone": "Europe/Madrid",
+        "date_format": "YYYY-MM-DD",
+        "timestamp_format": "ISO-8601"
+    },
+    "archive": {
+        "name": "PI220 Public Document Archive",
+        "minimum_latest_publications": 2,
+        "latest_order": "published_at_descending",
+        "latest_selection_requires": [
+            "publication_state",
+            "published_at",
+            "document_reference"
+        ],
+        "exclude_unpublished": true,
+        "exclude_withdrawn": true
+    },
+    "workflow_statuses": [
+        "PENDING",
+        "REVIEWED",
+        "CLASSIFIED",
+        "APPROVED",
+        "VERIFIED",
+        "ONGOING",
+        "ARCHIVED"
+    ],
+    "publication_states": [
+        "DRAFT",
+        "PUBLISHED",
+        "WITHDRAWN"
+    ],
+    "access_classifications": [
+        "PUBLIC",
+        "INTERNAL",
+        "CONFIDENTIAL",
+        "RESTRICTED"
+    ],
+    "document_categories": [
+        "CORPORATE",
+        "GOVERNANCE",
+        "LEGAL",
+        "PROJECTS",
+        "ENGINEERING",
+        "RESEARCH",
+        "TECHNICAL",
+        "FINANCIAL",
+        "MARITIME",
+        "HUMANITARIAN",
+        "COMMUNICATIONS",
+        "AUDIT",
+        "HISTORICAL",
+        "OTHER"
+    ],
+    "financial_record_categories": [
+        "BUDGETS",
+        "INCOME",
+        "EXPENDITURE",
+        "FUNDING",
+        "INVESTMENTS",
+        "ASSETS",
+        "LIABILITIES",
+        "CONTRACTS",
+        "INVOICES",
+        "FINANCIAL_STATEMENTS",
+        "AUDIT_REPORTS",
+        "OTHER"
+    ],
+    "document_metadata": [
+        "document_reference",
+        "title",
+        "description",
+        "project_reference",
+        "document_category",
+        "workflow_status",
+        "publication_state",
+        "access_classification",
+        "created_at",
+        "updated_at",
+        "reviewed_at",
+        "approved_at",
+        "verified_at",
+        "published_at",
+        "archived_at",
+        "version",
+        "author_or_origin",
+        "responsible_reviewer",
+        "file_name",
+        "file_format",
+        "file_sha256"
+    ],
+    "security": {
+        "public_archive_requires_public_classification": true,
+        "public_archive_requires_published_state": true,
+        "public_archive_requires_approval": true,
+        "restricted_records_excluded_from_public_search": true,
+        "administrator_separate_from_public_archive": true,
+        "publication_requires_explicit_authorization": true,
+        "preserve_revision_history": true
+    },
+    "financial_records": {
+        "enabled": true,
+        "separate_category_register": true,
+        "require_reporting_period": true,
+        "require_currency": true,
+        "require_source_document": true,
+        "require_reconciliation_status": true,
+        "public_disclosure_requires_review": true
+    },
+    "audit": {
+        "enabled": true,
+        "record_creation": true,
+        "record_modification": true,
+        "record_review": true,
+        "record_approval": true,
+        "record_verification": true,
+        "record_publication": true,
+        "record_withdrawal": true,
+        "preserve_previous_versions": true
+    }
+}

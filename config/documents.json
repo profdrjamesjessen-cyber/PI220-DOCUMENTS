@@ -1,0 +1,37 @@
+{
+    "registry": {
+        "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
+        "version": "001.2",
+        "updated_at": "2026-12-15",
+        "timezone": "Europe/Madrid",
+        "description": "Public document records approved for display by PI220-DOCUMENTS."
+    },
+    "documents": [
+        {
+            "document_reference": "PI220-COM-0001",
+            "title": "PI220 — Formal Petition for Bilateral Talks and Humanitarian Cooperation",
+            "description": "Formal petition requesting preliminary bilateral talks, humanitarian maritime facility authorization and cooperation on social and urbanistic reforms.",
+            "project_reference": null,
+            "document_category": "COMMUNICATIONS",
+            "storage_category": "005",
+            "storage_stage": "03 PUBLISHED",
+            "workflow_status": "APPROVED",
+            "publication_state": "PUBLISHED",
+            "access_classification": "PUBLIC",
+            "created_at": null,
+            "updated_at": "2026-12-15",
+            "approved_at": null,
+            "published_at": null,
+            "archived_at": null,
+            "version": "1.0",
+            "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
+            "responsible_reviewer": null,
+            "file_name": "000-00 PI220 RESCUE DAY PETITION.md",
+            "file_format": "MARKDOWN",
+            "file_sha256": "245ec2679cdc6a622313b1e5d4aa68ac1c6ea76a996c136fd3e11dd02771e618",
+            "source_commit": "3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0",
+            "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0/000-00%20PI220%20RESCUE%20DAY%20PETITION.md",
+            "source_url": "https://github.com/profdrjamesjessen-cyber/PI220/blob/3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0/000-00%20PI220%20RESCUE%20DAY%20PETITION.md"
+        }
+    ]
+}
