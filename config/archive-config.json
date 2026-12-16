@@ -1,7 +1,7 @@
 {
     "application": {
         "name": "PI220-DOCUMENTS",
-        "build": "001.2",
+        "build": "001.3",
         "application_id": "APP-006",
         "record_system": "PI220-PUBLIC-ARCHIVE",
         "timezone": "Europe/Madrid",
@@ -11,26 +11,30 @@
     "archive": {
         "name": "PI220 Public Document Archive",
         "minimum_latest_publications": 2,
-        "latest_order": "published_at_descending",
+        "latest_order": "explicit_registry_assignment",
         "latest_selection_requires": [
-            "publication_state",
-            "published_at",
-            "document_reference"
+            "registry.latest_publications[].document_reference",
+            "public_access_classification"
         ],
-        "exclude_unpublished": true,
-        "exclude_withdrawn": true
+        "exclude_unpublished": false,
+        "exclude_withdrawn": false,
+        "exclude_archived": false
     },
     "workflow_statuses": [
-        "PENDING",
-        "REVIEWED",
-        "CLASSIFIED",
         "APPROVED",
-        "VERIFIED",
+        "ARCHIVED",
+        "CLASSIFIED",
         "ONGOING",
-        "ARCHIVED"
+        "PENDING",
+        "PUBLISHED",
+        "REVIEWED",
+        "VERIFIED",
+        "WORKING"
     ],
     "publication_states": [
+        "ARCHIVED",
         "DRAFT",
+        "NOT_PUBLISHED",
         "PUBLISHED",
         "WITHDRAWN"
     ],
@@ -41,20 +45,22 @@
         "RESTRICTED"
     ],
     "document_categories": [
-        "CORPORATE",
-        "GOVERNANCE",
-        "LEGAL",
-        "PROJECTS",
-        "ENGINEERING",
-        "RESEARCH",
-        "TECHNICAL",
-        "FINANCIAL",
-        "MARITIME",
-        "HUMANITARIAN",
-        "COMMUNICATIONS",
         "AUDIT",
+        "COMMUNICATIONS",
+        "CORPORATE",
+        "ENGINEERING",
+        "ENGINEERING_AND_SCIENTIFIC_PAPERS",
+        "FINANCIAL",
+        "GOVERNANCE",
         "HISTORICAL",
-        "OTHER"
+        "HUMANITARIAN",
+        "LEGAL",
+        "MARITIME",
+        "OTHER",
+        "PROJECTS",
+        "PUBLIC_DEVELOPMENT_PROJECTS",
+        "RESEARCH",
+        "TECHNICAL"
     ],
     "financial_record_categories": [
         "BUDGETS",
@@ -95,12 +101,14 @@
     ],
     "security": {
         "public_archive_requires_public_classification": true,
-        "public_archive_requires_published_state": true,
-        "public_archive_requires_approval": true,
+        "public_archive_requires_published_state": false,
+        "public_archive_requires_approval": false,
         "restricted_records_excluded_from_public_search": true,
         "administrator_separate_from_public_archive": true,
         "publication_requires_explicit_authorization": true,
-        "preserve_revision_history": true
+        "preserve_revision_history": true,
+        "lifecycle_independent_from_public_access": true,
+        "category_008_excluded_by_default": false
     },
     "financial_records": {
         "enabled": true,
