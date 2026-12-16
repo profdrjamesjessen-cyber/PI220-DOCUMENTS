@@ -32,6 +32,35 @@
             "source_commit": "3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0",
             "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0/000-00%20PI220%20RESCUE%20DAY%20PETITION.md",
             "source_url": "https://github.com/profdrjamesjessen-cyber/PI220/blob/3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0/000-00%20PI220%20RESCUE%20DAY%20PETITION.md"
-        }
+        },
+
+   
+{
+    "document_reference": "PI220-ENG-0001",
+    "title": "PI220 — SENTIENT-002 DEVELOPMENT ROADMAP (OUTDATED)",
+    "description": "Historical public record of SENTIENT-002 development, technical architecture, completed milestones, operational baseline and remaining execution roadmap. Archived and retained for historical reference. This document is outdated and must not be treated as the current implementation specification.",
+    "project_reference": "APP-005 / SENTIENT-002",
+    "document_category": "ENGINEERING AND SCIENTIFIC PAPERS",
+    "storage_category": "005",
+    "storage_stage": "04 ARCHIVED",
+    "workflow_status": "APPROVED",
+    "publication_state": "PUBLISHED",
+    "access_classification": "PUBLIC",
+    "created_at": null,
+    "updated_at": "2026-12-16",
+    "approved_at": null,
+    "published_at": null,
+    "archived_at": null,
+    "version": "1.0",
+    "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
+    "responsible_reviewer": null,
+    "file_name": "SENTIENT ROADMAP (OUTDATED).md",
+    "file_format": "MARKDOWN",
+    "file_sha256": "PENDING_SHA256_VERIFICATION",
+    "source_commit": "e5c0a2640ef838304fb3f8c08eae01b92e522ee8",
+    "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/e5c0a2640ef838304fb3f8c08eae01b92e522ee8/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20%28OUTDATED%29.md",
+    "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/e5c0a2640ef838304fb3f8c08eae01b92e522ee8/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20%28OUTDATED%29.md"
+}
+
     ]
 }
