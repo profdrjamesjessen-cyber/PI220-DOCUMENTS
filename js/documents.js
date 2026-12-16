@@ -1,7 +1,7 @@
 
 /* =========================================================
    PI220-DOCUMENTS — DOCUMENT CATALOGUE LOADER
-   BUILD 001.4
+   BUILD 001.5
 
    Source of public records: config/documents.json
 
@@ -17,11 +17,12 @@
    - Retain GitHub source links as external links.
 
    Publication slots:
-   - publication_slot: 1 -> Publication Slot 01
-   - publication_slot: 2 -> Publication Slot 02
+   - registry.latest_publications[0] -> Publication Slot 01
+   - registry.latest_publications[1] -> Publication Slot 02
 
-   A pinned record does not require a publication date
-   to appear in its assigned slot.
+   Slot assignments are explicit registry references.
+   Their date basis is displayed without calling it a
+   publication date unless published_at is verified.
 
    Publication dates are never invented or inferred.
 
@@ -35,6 +36,7 @@
 
     var registryUrl = "config/documents.json";
     var publicDocuments = [];
+    var latestPublicationSlots = [];
     var searchInput;
     var categoryFilter;
     var statusElement;
@@ -117,6 +119,13 @@
             return false;
         }
 
+        /*
+         * Public accessibility is independent from lifecycle.
+         * WORKING, PUBLISHED and ARCHIVED records can all be
+         * listed when explicitly classified PUBLIC. Their
+         * workflow_status and publication_state are preserved
+         * as metadata and are not rewritten by this gate.
+         */
         if (!isNonEmptyString(record.document_reference) ||
             !isNonEmptyString(record.title) ||
             !isNonEmptyString(record.document_category) ||
@@ -128,14 +137,7 @@
             return false;
         }
 
-        if (record.publication_state !== "PUBLISHED" ||
-            record.access_classification !== "PUBLIC" ||
-            record.workflow_status !== "APPROVED" ||
-            record.storage_category === "008") {
-            return false;
-        }
-
-        return true;
+        return record.access_classification === "PUBLIC";
     }
 
     /* =========================================================
@@ -144,10 +146,15 @@
 
     function getPinnedRecords(slotNumber) {
         var matches = [];
+        var assignment = latestPublicationSlots[slotNumber - 1];
         var i;
 
+        if (!assignment || !isNonEmptyString(assignment.document_reference)) {
+            return matches;
+        }
+
         for (i = 0; i < publicDocuments.length; i++) {
-            if (publicDocuments[i].publication_slot === slotNumber) {
+            if (publicDocuments[i].document_reference === assignment.document_reference) {
                 matches.push(publicDocuments[i]);
             }
         }
@@ -232,7 +239,7 @@
        05 — DOCUMENT CARD
        ========================================================= */
 
-    function makeDocumentCard(record, slotLabel) {
+    function makeDocumentCard(record, slotLabel, slotMetadata) {
         var card = createElement("article", "document-card");
 
         card.setAttribute(
@@ -254,7 +261,12 @@
             slotLabel || record.document_reference
         );
 
-        appendText(top, "span", "document-status", "PUBLISHED");
+        appendText(
+            top,
+            "span",
+            "document-status",
+            record.storage_stage || record.publication_state || record.workflow_status
+        );
 
         card.appendChild(top);
 
@@ -303,12 +315,21 @@
             record.document_reference
         );
 
-        appendText(
-            footer,
-            "span",
-            "document-date",
-            formatDate(record.published_at)
-        );
+        var dateText;
+
+        if (slotMetadata && isNonEmptyString(slotMetadata.display_date)) {
+            dateText = "Record date: " + formatDate(slotMetadata.display_date) +
+                (isNonEmptyString(slotMetadata.date_basis) ?
+                    " (" + slotMetadata.date_basis + ")" : "");
+        } else if (isNonEmptyString(record.published_at)) {
+            dateText = "Published: " + formatDate(record.published_at);
+        } else if (isNonEmptyString(record.created_at)) {
+            dateText = "Record date: " + formatDate(record.created_at);
+        } else {
+            dateText = "Publication date not recorded";
+        }
+
+        appendText(footer, "span", "document-date", dateText);
 
         card.appendChild(footer);
 
@@ -407,7 +428,8 @@
                 container.appendChild(
                     makeDocumentCard(
                         record,
-                        "PUBLICATION SLOT 0" + slotNumber
+                        "PUBLICATION SLOT 0" + slotNumber,
+                        latestPublicationSlots[slotNumber - 1]
                     )
                 );
 
@@ -417,8 +439,7 @@
             container.appendChild(
                 makeEmptyCard(
                     "No pinned public publication registered",
-                    "Assign publication_slot: " + slotNumber +
-                    " to one approved, published and public document record in the central register.",
+                    "Assign one existing public document_reference in registry.latest_publications for this slot. The record's lifecycle status remains unchanged.",
                     "PUBLICATION SLOT 0" + slotNumber,
                     "AWAITING PINNED PUBLICATION"
                 )
@@ -598,6 +619,11 @@
        ========================================================= */
 
     function loadRegistry() {
+        publicDocuments = [];
+        latestPublicationSlots = [];
+        renderLatest();
+        renderArchive();
+        renderCategoryCounts();
         showStatus("Loading public document register...", false);
 
         var request = new XMLHttpRequest();
@@ -669,6 +695,9 @@
             }
 
             publicDocuments = [];
+            latestPublicationSlots =
+                Object.prototype.toString.call(data.registry.latest_publications) === "[object Array]" ?
+                    data.registry.latest_publications.slice(0, 2) : [];
 
             var rejected = 0;
             var i;
@@ -768,4 +797,4 @@
 
 }());
 
-/* END — PI220-DOCUMENTS DOCUMENT CATALOGUE LOADER BUILD 001.4 */
+/* END — PI220-DOCUMENTS DOCUMENT CATALOGUE LOADER BUILD 001.5 */
