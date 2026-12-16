@@ -1,227 +1,96 @@
 
 /* =========================================================
-   19 — PI220 DOCUMENTS
-   BUILD 001.5 — RESTORED WORKSPACE SCROLLING
+   PI220 DOCUMENTS
+   PUBLIC RECORDS & ACCOUNTABILITY ARCHIVE
+
+   BUILD 001.3 — CONSOLIDATED APPLICATION STYLESHEET
+
+   Authority:
+   - Global design system
+   - Application layout
+   - Interface components
+   - Responsive behavior
+   - Accessibility
+   - Document registry presentation
+   - Integrated Markdown reader
+
+   HTML contains structure only.
+   JavaScript contains application behavior.
    ========================================================= */
 
-/* COMPACT LATEST PUBLICATIONS — PRESERVED */
 
-.latest-grid {
-    gap: 10px;
+/* =========================================================
+   01 — DESIGN SYSTEM
+   ========================================================= */
+
+   :root {
+    --color-background: #080e18;
+    --color-background-deep: #060b12;
+
+    --color-taskbar-top: #142437;
+    --color-taskbar-bottom: #0b1421;
+
+    --color-panel: #101d2b;
+    --color-panel-raised: #17283a;
+
+    --color-text: #e1eaf1;
+    --color-muted: #8296a8;
+    --color-subtle: #52677a;
+
+    --color-accent: #55bce8;
+    --color-accent-bright: #83d5f5;
+
+    --color-gold: #b99a61;
+    --color-terminal-green: #78d69a;
+
+    --color-border: #263b50;
+    --color-border-bright: #36536c;
+
+    --sidebar-width: 230px;
+    --header-height: 66px;
+    --footer-height: 35px;
+
+    --spacing-small: 8px;
+    --spacing-medium: 16px;
+    --spacing-large: 24px;
+
+    --radius-small: 4px;
+    --radius-medium: 5px;
 }
 
-.latest-grid .document-card {
-    min-height: 0;
-    padding: 11px 13px;
-    justify-content: flex-start;
+
+/* =========================================================
+   02 — RESET AND BASE
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+
+    scrollbar-width: thin;
+    scrollbar-color: #36536c #080e18;
 }
 
-.latest-grid .document-title {
-    margin: 7px 0 4px;
-    font-size: 13px;
-    line-height: 1.35;
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
 }
 
-.latest-grid .document-description {
-    font-size: 11px;
-    line-height: 1.4;
-
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
+body {
     overflow: hidden;
+
+    background: var(--color-background);
+    color: var(--color-text);
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
-.latest-grid .document-footer {
-    margin-top: 8px;
-    padding-top: 7px;
+button,
+input,
+select,
+textarea {
+    font: inherit;
 }
-
-.latest-grid .document-details,
-.latest-grid .document-actions {
-    margin-top: 7px;
-}
-
-
-/* DESKTOP — MAIN WORKSPACE OWNS THE SCROLLBAR */
-
-@media (min-width: 651px) {
-
-    .workspace {
-        min-height: 0;
-        overflow: hidden;
-    }
-
-    .main-content {
-        display: block;
-
-        min-width: 0;
-        min-height: 0;
-
-        height: 100%;
-        overflow-x: hidden;
-        overflow-y: auto;
-
-        scrollbar-width: thin;
-        scrollbar-color: #36536c #080e18;
-    }
-
-    /* Restore natural archive-panel sizing */
-
-    .archive-panel {
-        display: block;
-
-        min-height: 0;
-        overflow: visible;
-    }
-
-    /* Archive records follow the document flow */
-
-    .archive-panel .document-list {
-        display: grid;
-
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
-
-        gap: 10px;
-
-        min-height: 0;
-        max-height: none;
-
-        overflow: visible;
-
-        padding-right: 0;
-    }
-
-    /* Reader uses the same main workspace scrollbar */
-
-    .document-reader {
-        min-width: 0;
-        overflow: visible;
-    }
-}
-
-
-/* GRID / LIST PRESENTATION */
-
-.document-list.view-grid {
-    display: grid;
-
-    grid-template-columns:
-        repeat(2, minmax(0, 1fr));
-
-    gap: 10px;
-}
-
-.document-list.view-list {
-    display: flex;
-    flex-direction: column;
-
-    gap: 5px;
-}
-
-.document-list.view-list .document-card {
-    min-height: 0;
-
-    display: grid;
-
-    grid-template-columns:
-        minmax(130px, 0.8fr)
-        minmax(0, 2fr)
-        auto;
-
-    align-items: center;
-    gap: 10px;
-
-    padding: 8px 11px;
-}
-
-.document-list.view-list .document-top {
-    grid-column: 1;
-    grid-row: 1;
-}
-
-.document-list.view-list .document-title {
-    grid-column: 2;
-    grid-row: 1;
-
-    margin: 0;
-    font-size: 12px;
-}
-
-.document-list.view-list .document-description {
-    grid-column: 2;
-    grid-row: 2;
-
-    font-size: 10px;
-    line-height: 1.35;
-}
-
-.document-list.view-list .document-details {
-    grid-column: 1;
-    grid-row: 2;
-
-    margin: 0;
-    font-size: 9px;
-}
-
-.document-list.view-list .document-footer {
-    grid-column: 3;
-    grid-row: 1;
-
-    flex-direction: column;
-    gap: 3px;
-
-    margin: 0;
-    padding: 0;
-
-    border: 0;
-}
-
-.document-list.view-list .document-actions {
-    grid-column: 3;
-    grid-row: 2;
-
-    margin: 0;
-    gap: 8px;
-}
-
-
-/* MOBILE — NATURAL PAGE SCROLLING */
-
-@media (max-width: 650px) {
-
-    .main-content {
-        display: block;
-
-        height: auto;
-        overflow: visible;
-    }
-
-    .archive-panel {
-        display: block;
-        overflow: visible;
-    }
-
-    .archive-panel .document-list {
-        max-height: none;
-        overflow: visible;
-    }
-
-    .document-list.view-list .document-card {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .document-list.view-list .document-footer {
-        flex-direction: row;
-        justify-content: space-between;
-    }
-
-    .document-list.view-list .document-actions {
-        margin-top: 8px;
-    }
-}
-
-/* END — BUILD 001.5 RESTORED WORKSPACE SCROLLING */
