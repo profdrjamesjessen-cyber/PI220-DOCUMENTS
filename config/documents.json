@@ -118,7 +118,36 @@
     "source_commit": "a70155fb02b17a04393e9af1a0dda7256f0b0aa5",
     "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/a70155fb02b17a04393e9af1a0dda7256f0b0aa5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/COMUNICACION%20INSTITUCIONAL%20FORMAL.md",
     "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/a70155fb02b17a04393e9af1a0dda7256f0b0aa5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/COMUNICACION%20INSTITUCIONAL%20FORMAL.md"
+}, 
+
+        
+{
+  "document_reference": "PI220-EVA-001",
+  "title": "PI220 — Final Corporate Website Valuation: Three-Scenario Economic Assessment",
+  "description": "Official PI220 corporate economic assessment establishing conservative, average industry standard and corporate website valuation scenarios, with an additional USD 10,000 corporate commercial premium in each scenario. SENTIENT-001 and SENTIENT-002 are expressly excluded and reserved for independent assessment.",
+  "project_reference": null,
+  "document_category": "CORPORATE",
+  "storage_category": "003",
+  "storage_stage": "03 PUBLISHED",
+  "workflow_status": "APPROVED",
+  "publication_state": "PUBLISHED",
+  "access_classification": "PUBLIC",
+  "created_at": null,
+  "updated_at": "2026-12-16",
+  "approved_at": null,
+  "published_at": null,
+  "archived_at": null,
+  "version": "2.0",
+  "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
+  "responsible_reviewer": null,
+  "file_name": "PI220 EVA 001.md",
+  "file_format": "MARKDOWN",
+  "file_sha256": null,
+  "source_commit": "7cb398cc4a942d63b0c14b424f1377b75bb99fa4",
+  "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/7cb398cc4a942d63b0c14b424f1377b75bb99fa4/DOCUMENTS/003%20-%20OFFICIAL%20PI220%20PUBLIC%20DEVELOPMENT%20PROJECTS/03%20PUBLISHED/PI220%20EVA%20001.md",
+  "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/7cb398cc4a942d63b0c14b424f1377b75bb99fa4/DOCUMENTS/003%20-%20OFFICIAL%20PI220%20PUBLIC%20DEVELOPMENT%20PROJECTS/03%20PUBLISHED/PI220%20EVA%20001.md"
 }
+
 
 
 
