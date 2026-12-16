@@ -1390,5 +1390,199 @@ textarea:focus {
 
 
 /* =========================================================
-   END — PI220 DOCUMENTS BUILD 001.3
+   19 — PI220 DOCUMENTS
+   BUILD 001.4 — COMPACT PUBLICATION / ARCHIVE LAYOUT
    ========================================================= */
+
+/* COMPACT LATEST PUBLICATIONS */
+
+.latest-grid {
+    gap: 10px;
+}
+
+.latest-grid .document-card {
+    min-height: 0;
+    padding: 11px 13px;
+    justify-content: flex-start;
+}
+
+.latest-grid .document-title {
+    margin: 7px 0 4px;
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.latest-grid .document-description {
+    font-size: 11px;
+    line-height: 1.4;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+}
+
+.latest-grid .document-footer {
+    margin-top: 8px;
+    padding-top: 7px;
+}
+
+.latest-grid .document-details,
+.latest-grid .document-actions {
+    margin-top: 7px;
+}
+
+/* MAIN APPLICATION — FIXED DESKTOP WORKSPACE */
+
+@media (min-width: 651px) {
+
+    .main-content {
+        display: flex;
+        flex-direction: column;
+
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    /* Archive receives the remaining workspace height */
+
+    .archive-panel {
+        display: flex;
+        flex: 1 1 auto;
+        flex-direction: column;
+
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .archive-panel .document-list {
+        flex: 1 1 auto;
+
+        min-height: 0;
+        max-height: none;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        padding-right: 7px;
+        align-content: start;
+    }
+
+    .archive-panel .archive-summary {
+        flex: 0 0 auto;
+    }
+}
+
+/* GRID / LIST PRESENTATION */
+
+.document-list.view-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.document-list.view-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.document-list.view-list .document-card {
+    min-height: 0;
+
+    display: grid;
+    grid-template-columns: minmax(130px, 0.8fr) minmax(0, 2fr) auto;
+
+    align-items: center;
+    gap: 10px;
+
+    padding: 8px 11px;
+}
+
+.document-list.view-list .document-top {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.document-list.view-list .document-title {
+    grid-column: 2;
+    grid-row: 1;
+
+    margin: 0;
+    font-size: 12px;
+}
+
+.document-list.view-list .document-description {
+    grid-column: 2;
+    grid-row: 2;
+
+    font-size: 10px;
+    line-height: 1.35;
+}
+
+.document-list.view-list .document-details {
+    grid-column: 1;
+    grid-row: 2;
+
+    margin: 0;
+    font-size: 9px;
+}
+
+.document-list.view-list .document-footer {
+    grid-column: 3;
+    grid-row: 1;
+
+    flex-direction: column;
+    gap: 3px;
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.document-list.view-list .document-actions {
+    grid-column: 3;
+    grid-row: 2;
+
+    margin: 0;
+    gap: 8px;
+}
+
+/* MOBILE — PRESERVE NATURAL PAGE SCROLLING */
+
+@media (max-width: 650px) {
+
+    .main-content {
+        display: block;
+        overflow: visible;
+    }
+
+    .archive-panel {
+        display: block;
+        overflow: visible;
+    }
+
+    .archive-panel .document-list {
+        max-height: none;
+        overflow: visible;
+    }
+
+    .document-list.view-list .document-card {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .document-list.view-list .document-footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .document-list.view-list .document-actions {
+        margin-top: 8px;
+    }
+}
+
+/* END — BUILD 001.4 COMPACT ARCHIVE LAYOUT */
+
+
