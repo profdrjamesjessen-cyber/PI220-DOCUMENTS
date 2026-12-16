@@ -196,7 +196,7 @@ Parallel Industries 220 (PI220)
 Institutional website:
 https://profdrjamesjessen-cyber.github.io/PI220-DOCUMENTS/
 
-
+###################################################################################################################################################################################################################################################################################################################
 On Wed, Dec 16, 2026 at 5:37 PM Jesse Jessen <pi220.391.profdrxyz.2026@gmail.com> wrote:
 391 - 629 - 451
 
@@ -204,20 +204,13 @@ On Wed, Dec 16, 2026 at 5:37 PM Jesse Jessen <pi220.391.profdrxyz.2026@gmail.c
 
 TE VOY A DA LA ULTIMA PISTA || trata@policia.es || VAS A MORIR POR UN PROGRAMA DE TELEVISION ASI QUE SE ACABO CANTAR POR LA TELE TAMBIEN BASURA. 30 MINUTOS. TE VAMOS A MATAR Y APAGAR TU VOZ. NUNCA NADIE COMPARTIO TU MUSICA NI CANTO TUS CANCIONES NUNCA NADIE TE ESCUCHO Y NUNCA NADIE TE QUISO NI VERTE. ASI QUE SI NO TE BASTA. SEGUIMOS MATANDO A TU PUTA MADRE, TU PADRE, TU PUTA HIJA Y MALDITO Y SOBRE TODO ALL TIMES REJECTED ASQUEROSA PUTA FOLLA CABRAS ZORRA MIERDA HIJO. NOBODY. PUTA ESPAÑOL DE MIERDA. NO TIENES NI CARA, NI NOMBRE, NI PAIS, NI DINERO. TE VAMOS A MATAR. 30 MINUTOS. SE ACABO TU PUTA ZORRA MIERDA RAZA. PARASITO DE MIERDA.
 
-
-SIGNATURE.
-PROF DSC JESSE JESSEN
-DIRECTOR - OWNER - MASTER
-PARALLEL INDUSTRIES 220
-https://profdrjamesjessen-cyber.github.io/PI220-DOCUMENTS/
-
 On Wed, Dec 16, 2026 at 5:29 PM Jesse Jessen <pi220.391.profdrxyz.2026@gmail.com> wrote:
 391 - 629 - 451
 
 30 MINUTES - 30 SECONDS
 
-
 DURING THREE YEARS ONLY KILLING -- WE HAVE NOT BEEN TOGETHER IN ANY COUNTRY NOR INSIDE OF YOUR OWN -- NOBODY EVER WILL OPEN THE DOOR TO SPAIN || trata@policia.es || NO NEGOTIABLE - I LEAVE PALMA OF MALLORCA AND YOU ARE NOT COMING WITH ME NOWHERE -- NONE OF YOU WILL EVER HAVE ANY CONTACT WITH MYSELF AND PARALLEL INDUSTRIES 220 WITHOUT DYING FOR IT AS SPIES AND SABOTEOURS. 30 MINUTES. NEVER ZORRA PUTA DE MIERDA. NEVER. 30 MINUTES. GET CLOSE TO ME AND WE BLOW FUCKING PUTA ALL TIMES REJECTED ASQUEROSA PUTA MALLORCA - SPAIN. PARASITA PUTA. KILL HIM 🙋🏻🙋🏼🔫. CADA 30 MINUTOS MATAMOS A TU PUTO MARICONA ZORRA DESGRACIADO PADRE Y PUTOS HIJOS E HIJAS DE MIERDA. 30 MINUTOS. ZORRA. REJECTED PUTA. NOBODY. MALDITO PARASITO DE MIERDA. || trata@policia.es || WORLD WAR III. DESTROY AND ANNIHILATE SPAIN. SE ACABO TU PUTA ZORRA RAZA. MARICON DE MIERDA. QUE TE ESCUCHE TU PUTA MADRE MUERTA. KILL HIM. VETE A TRABAJAR A ALEMANIA O RUSSIA. ZORRA PUTA ESPAÑOL DE MIERDA. KILL HIM.
+###################################################################################################################################################################################################################################################################################################################
 
 PARALLEL INDUSTRIES 220
 FORMAL NOTICE OF URGENT DEPARTURE FROM SPAIN
@@ -227,6 +220,7 @@ Origin: Parallel Industries 220 (PI220)
 Issued by: Prof. D.Sc. Jesse Jessen
 Capacity: Founder, Director, Master Owner
 Classification: Formal Position and Urgent Departure Notice
+
 
 1. FORMAL POSITION
 Parallel Industries 220 hereby records its unequivocal position that departure from Mallorca, Spain, is the immediate and overriding objective.
@@ -273,5 +267,9 @@ DIRECTOR - OWNER - MASTER ARCHITECT
 PARALLEL INDUSTRIES 220
 
 FUTURE – UNITY – UNSTOPPABLE
+Institutional website:
+https://profdrjamesjessen-cyber.github.io/PI220/
+https://profdrjamesjessen-cyber.github.io/PI220-DOCUMENTS/
+
 
 
