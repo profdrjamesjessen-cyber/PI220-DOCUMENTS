@@ -1,27 +1,36 @@
 
 /* =========================================================
    PI220-DOCUMENTS — DOCUMENT CATALOGUE LOADER
-   BUILD 001.3
+   BUILD 001.4
 
    Source of public records: config/documents.json
 
    Responsibilities:
    - Load the central JSON register.
    - Enforce the public display gate.
-   - Render latest dated publications and archive records.
-   - Filter the archive by category and search terms.
+   - Render two explicitly assigned publication slots.
+   - Validate unique publication-slot assignments.
+   - Render archive records.
+   - Filter archive by category and search terms.
    - Provide category section counts.
    - Open Markdown documents in the integrated document reader.
    - Retain GitHub source links as external links.
 
+   Publication slots:
+   - publication_slot: 1 -> Publication Slot 01
+   - publication_slot: 2 -> Publication Slot 02
+
+   A pinned record does not require a publication date
+   to appear in its assigned slot.
+
+   Publication dates are never invented or inferred.
+
    This file does not scan local folders, publish documents,
    edit the registry, or provide access control to GitHub files.
 
-   The JSON register must contain only records approved for
-   public release. Public links are publicly accessible.
    ========================================================= */
 
-   (function () {
+(function () {
     "use strict";
 
     var registryUrl = "config/documents.json";
@@ -81,6 +90,15 @@
             return "Publication date not recorded";
         }
 
+        /*
+         * Accept only an ISO calendar date or a valid
+         * ISO date-time. Do not invent dates.
+         */
+
+        if (!/^\d{4}-\d{2}-\d{2}(T.*)?$/.test(value)) {
+            return "Publication date not recorded";
+        }
+
         var date = new Date(value);
 
         if (isNaN(date.getTime())) {
@@ -121,19 +139,45 @@
     }
 
     /* =========================================================
-       03 — INTEGRATED DOCUMENT READER CONNECTION
+       03 — PUBLICATION SLOT VALIDATION
+       ========================================================= */
+
+    function getPinnedRecords(slotNumber) {
+        var matches = [];
+        var i;
+
+        for (i = 0; i < publicDocuments.length; i++) {
+            if (publicDocuments[i].publication_slot === slotNumber) {
+                matches.push(publicDocuments[i]);
+            }
+        }
+
+        return matches;
+    }
+
+    function getPinnedRecord(slotNumber) {
+        var matches = getPinnedRecords(slotNumber);
+
+        /*
+         * Fail closed when a slot has duplicate assignments.
+         * Never select an arbitrary record from duplicates.
+         */
+
+        if (matches.length !== 1) {
+            return null;
+        }
+
+        return matches[0];
+    }
+
+    /* =========================================================
+       04 — INTEGRATED DOCUMENT READER CONNECTION
        ========================================================= */
 
     function openDocument(record, event) {
         if (event) {
             event.preventDefault();
         }
-
-        /*
-         * The reader engine is loaded by index.html.
-         * Its API is checked at the moment the user opens
-         * a document, after all scripts have loaded.
-         */
 
         if (!window.PI220DocumentReader ||
             typeof window.PI220DocumentReader.open !== "function") {
@@ -147,11 +191,6 @@
 
             return false;
         }
-
-        /*
-         * Recheck the public record before passing it
-         * to the document reader.
-         */
 
         if (!isPublicRecord(record)) {
             if (statusElement) {
@@ -179,11 +218,6 @@
     function makeReaderLink(record, className, label) {
         var link = createElement("a", className, label);
 
-        /*
-         * These links are reader controls, not raw document
-         * destinations. No target="_blank" is assigned.
-         */
-
         link.href = "#documentReader";
         link.setAttribute("role", "button");
 
@@ -195,7 +229,7 @@
     }
 
     /* =========================================================
-       04 — DOCUMENT CARD
+       05 — DOCUMENT CARD
        ========================================================= */
 
     function makeDocumentCard(record, slotLabel) {
@@ -288,11 +322,6 @@
 
         actions.appendChild(openLink);
 
-        /*
-         * GitHub SOURCE remains an external link.
-         * It does not open the integrated Markdown reader.
-         */
-
         if (isHttpsUrl(record.source_url)) {
             var sourceLink = createElement(
                 "a",
@@ -313,10 +342,10 @@
     }
 
     /* =========================================================
-       05 — EMPTY DOCUMENT CARD
+       06 — EMPTY PUBLICATION SLOT
        ========================================================= */
 
-    function makeEmptyCard(title, description, slot) {
+    function makeEmptyCard(title, description, slot, statusText) {
         var card = createElement("article", "document-card empty");
         var top = createElement("div", "document-top");
 
@@ -331,7 +360,7 @@
             top,
             "span",
             "document-status",
-            "AWAITING DATED PUBLICATION"
+            statusText || "AWAITING PINNED PUBLICATION"
         );
 
         card.appendChild(top);
@@ -343,7 +372,7 @@
     }
 
     /* =========================================================
-       06 — LATEST PUBLICATIONS
+       07 — PINNED LATEST PUBLICATIONS
        ========================================================= */
 
     function renderLatest() {
@@ -355,47 +384,50 @@
 
         container.textContent = "";
 
-        var dated = [];
-        var i;
+        var slotNumber;
 
-        for (i = 0; i < publicDocuments.length; i++) {
-            var value = publicDocuments[i].published_at;
+        for (slotNumber = 1; slotNumber <= 2; slotNumber++) {
+            var matches = getPinnedRecords(slotNumber);
+            var record = getPinnedRecord(slotNumber);
 
-            if (isNonEmptyString(value) &&
-                !isNaN(new Date(value).getTime())) {
-                dated.push(publicDocuments[i]);
-            }
-        }
-
-        dated.sort(function (a, b) {
-            return new Date(b.published_at).getTime() -
-                new Date(a.published_at).getTime();
-        });
-
-        for (i = 0; i < 2; i++) {
-            if (dated[i]) {
-                container.appendChild(
-                    makeDocumentCard(
-                        dated[i],
-                        "LATEST PUBLICATION 0" + (i + 1)
-                    )
-                );
-            } else {
+            if (matches.length > 1) {
                 container.appendChild(
                     makeEmptyCard(
-                        i === 0 ?
-                            "No dated public publication registered" :
-                            "No second dated publication registered",
-                        "A public record must have a verified publication date to qualify for the latest-publications list.",
-                        "PUBLICATION SLOT 0" + (i + 1)
+                        "Duplicate publication-slot assignment",
+                        "More than one public record is assigned to this slot. Correct the registry so that only one record uses this publication slot.",
+                        "PUBLICATION SLOT 0" + slotNumber,
+                        "REGISTRY CONFLICT"
                     )
                 );
+
+                continue;
             }
+
+            if (record) {
+                container.appendChild(
+                    makeDocumentCard(
+                        record,
+                        "PUBLICATION SLOT 0" + slotNumber
+                    )
+                );
+
+                continue;
+            }
+
+            container.appendChild(
+                makeEmptyCard(
+                    "No pinned public publication registered",
+                    "Assign publication_slot: " + slotNumber +
+                    " to one approved, published and public document record in the central register.",
+                    "PUBLICATION SLOT 0" + slotNumber,
+                    "AWAITING PINNED PUBLICATION"
+                )
+            );
         }
     }
 
     /* =========================================================
-       07 — PUBLIC ARCHIVE
+       08 — PUBLIC ARCHIVE
        ========================================================= */
 
     function renderArchive() {
@@ -412,7 +444,8 @@
                 makeEmptyCard(
                     "No public documents registered",
                     "No records currently satisfy the public publication requirements.",
-                    "PUBLIC ARCHIVE"
+                    "PUBLIC ARCHIVE",
+                    "NO PUBLIC RECORDS"
                 )
             );
 
@@ -432,7 +465,7 @@
     }
 
     /* =========================================================
-       08 — CATEGORY COUNTS
+       09 — CATEGORY COUNTS
        ========================================================= */
 
     function renderCategoryCounts() {
@@ -473,7 +506,7 @@
     }
 
     /* =========================================================
-       09 — ARCHIVE FILTERS
+       10 — ARCHIVE FILTERS
        ========================================================= */
 
     function applyFilters() {
@@ -545,7 +578,7 @@
     }
 
     /* =========================================================
-       10 — REGISTRY STATUS
+       11 — REGISTRY STATUS
        ========================================================= */
 
     function showStatus(message, isError) {
@@ -561,7 +594,7 @@
     }
 
     /* =========================================================
-       11 — CENTRAL JSON REGISTRY
+       12 — CENTRAL JSON REGISTRY
        ========================================================= */
 
     function loadRegistry() {
@@ -659,6 +692,19 @@
                     (data.registry.updated_at || "DATE NOT RECORDED");
             }
 
+            var slotOne = getPinnedRecords(1);
+            var slotTwo = getPinnedRecords(2);
+
+            var slotWarnings = [];
+
+            if (slotOne.length > 1) {
+                slotWarnings.push("Slot 01 has duplicate assignments.");
+            }
+
+            if (slotTwo.length > 1) {
+                slotWarnings.push("Slot 02 has duplicate assignments.");
+            }
+
             showStatus(
                 String(publicDocuments.length) +
                 (publicDocuments.length === 1 ?
@@ -669,8 +715,13 @@
                         " " + rejected +
                         " non-public or incomplete record(s) excluded." :
                         ""
+                ) +
+                (
+                    slotWarnings.length ?
+                        " " + slotWarnings.join(" ") :
+                        ""
                 ),
-                false
+                slotWarnings.length > 0
             );
         };
 
@@ -685,7 +736,7 @@
     }
 
     /* =========================================================
-       12 — REGISTRY REFRESH
+       13 — REGISTRY REFRESH
        ========================================================= */
 
     function initializeRefresh() {
@@ -697,7 +748,7 @@
     }
 
     /* =========================================================
-       13 — APPLICATION INITIALIZATION
+       14 — APPLICATION INITIALIZATION
        ========================================================= */
 
     function initialize() {
@@ -717,4 +768,4 @@
 
 }());
 
-/* END — PI220-DOCUMENTS DOCUMENT CATALOGUE LOADER BUILD 001.3 */
+/* END — PI220-DOCUMENTS DOCUMENT CATALOGUE LOADER BUILD 001.4 */
