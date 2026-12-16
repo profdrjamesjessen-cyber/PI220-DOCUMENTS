@@ -102,23 +102,8 @@
             return false;
         }
 
-        if (record.publication_state !== "PUBLISHED") {
-            return false;
-        }
-
-        if (record.access_classification !== "PUBLIC") {
-            return false;
-        }
-
-        if (record.workflow_status !== "APPROVED") {
-            return false;
-        }
-
-        if (String(record.storage_category) === "008") {
-            return false;
-        }
-
-        return true;
+        /* Public access is separate from document lifecycle. */
+        return record.access_classification === "PUBLIC";
     }
 
     /* =========================================================
