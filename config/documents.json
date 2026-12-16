@@ -220,6 +220,40 @@
       "source_commit": "c5f47de28cc8e06bcb29d31c5960f8cbc2190d56",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/c5f47de28cc8e06bcb29d31c5960f8cbc2190d56/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20(OUTDATED).md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/c5f47de28cc8e06bcb29d31c5960f8cbc2190d56/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20(OUTDATED).md"
-    }
+    },
+    {
+  "document_reference": "PI220-LEG-001",
+  "title": "PI220 — Non-Negotiable Position: Departure from Spain",
+  "description": "Formal institutional position recording PI220's demand for immediate, safe and lawful departure from Mallorca, Spain, including the preservation of personal safety, corporate property and intellectual assets, and an express prohibition of physical violence.",
+  "project_reference": null,
+  "document_category": "LEGALITIES",
+  "storage_category": "001",
+  "storage_category_name": "OFFICIAL PI220 LEGALITIES AND COMPLAINTS",
+  "storage_stage": "03 PUBLISHED",
+  "workflow_status": "PUBLISHED",
+  "publication_state": "PUBLISHED",
+  "access_classification": "PUBLIC",
+  "document_declared_classification": null,
+  "review_flags": [
+    "SAFETY_REVIEW_REQUIRED",
+    "SIGNATURE_CLARIFICATION_REQUIRED",
+    "NON_ESCALATION_STATEMENT"
+  ],
+  "created_at": "2026-12-16",
+  "updated_at": null,
+  "approved_at": null,
+  "published_at": null,
+  "archived_at": null,
+  "version": "1.0",
+  "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
+  "responsible_reviewer": null,
+  "file_name": "NON-NEGOTIABLE POSITION-DEPARTURE.md",
+  "file_path": "DOCUMENTS/001 - OFFICIAL PI220 LEGALITIES AND COMPLAINTS/03 PUBLISHED/NON-NEGOTIABLE POSITION-DEPARTURE.md",
+  "file_format": "MARKDOWN",
+  "file_sha256": null,
+  "source_commit": "a0006df2c6c6d9d3d41e8daf3964a39b911201fc",
+  "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/a0006df2c6c6d9d41e8daf3964a39b911201fc/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/NON-NEGOTIABLE%20POSITION-DEPARTURE.md",
+  "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/a0006df2c6c6d9d41e8daf3964a39b911201fc/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/NON-NEGOTIABLE%20POSITION-DEPARTURE.md"
+}
   ]
 }
