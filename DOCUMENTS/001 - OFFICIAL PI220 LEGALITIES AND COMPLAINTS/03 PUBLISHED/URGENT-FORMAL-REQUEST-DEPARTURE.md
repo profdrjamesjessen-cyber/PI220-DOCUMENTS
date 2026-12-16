@@ -17,7 +17,7 @@ TO: Spanish Emergency Services and the Competent Authorities
 For urgent attention and appropriate referral to the relevant
 police, social, immigration and legal-assistance services.
 
-#########################################################################################################################################################
+########################################################################################################################################
 
 Estoy siendo objeto de vigilancia o seguimiento. Tengo armas a mi alcance y anteriormente he expresado amenazas de violencia.
 
