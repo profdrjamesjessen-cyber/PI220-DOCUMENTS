@@ -7,6 +7,8 @@
         "description": "Public document records approved for display by PI220-DOCUMENTS."
     },
     "documents": [
+
+        
         {
             "document_reference": "PI220-COM-0001",
             "title": "PI220 — Formal Petition for Bilateral Talks and Humanitarian Cooperation",
@@ -60,7 +62,38 @@
     "source_commit": "e5c0a2640ef838304fb3f8c08eae01b92e522ee8",
     "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/e5c0a2640ef838304fb3f8c08eae01b92e522ee8/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20%28OUTDATED%29.md",
     "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/e5c0a2640ef838304fb3f8c08eae01b92e522ee8/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20%28OUTDATED%29.md"
+}, 
+
+        
+{
+    "document_reference": "PI220-ENG-0002",
+    "title": "PI220 — HSNIP PROGRAMME: THE HEARTBEAT SIGNATURE",
+    "description": "Founding programme master document establishing the PI220 Heartbeat Signature and Node Identity Protocol (HSNIP). Records the original research concept, authorship, proposed node identity architecture, authenticated heartbeat framework, operational lifecycle model, security principles, implementation roadmap, validation framework and programme governance. This document describes a founding concept and proposed engineering programme; it must not be interpreted as evidence of completed implementation, production deployment or security certification.",
+    "project_reference": "PI220-HSNIP-MASTER-001",
+    "document_category": "ENGINEERING AND SCIENTIFIC PAPERS",
+    "storage_category": "005",
+    "storage_stage": "03 PUBLISHED",
+    "workflow_status": "APPROVED",
+    "publication_state": "PUBLISHED",
+    "access_classification": "PUBLIC",
+    "created_at": "2026-12-07",
+    "updated_at": "2026-12-16",
+    "approved_at": null,
+    "published_at": null,
+    "archived_at": null,
+    "version": "1.0.0",
+    "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220), with architectural development by Prof. Dr. Sentient",
+    "responsible_reviewer": null,
+    "file_name": "HSNIP HEARTBEAT SIGNATURE .md",
+    "file_format": "MARKDOWN",
+    "file_sha256": "PENDING_SHA256_VERIFICATION",
+    "source_commit": "df1b1993f89ea8fe9deea09018abda8109439691",
+    "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/df1b1993f89ea8fe9deea09018abda8109439691/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/HSNIP%20HEARTBEAT%20SIGNATURE%20.md",
+    "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/df1b1993f89ea8fe9deea09018abda8109439691/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/HSNIP%20HEARTBEAT%20SIGNATURE%20.md"
 }
+
+
+
 
     ]
 }
