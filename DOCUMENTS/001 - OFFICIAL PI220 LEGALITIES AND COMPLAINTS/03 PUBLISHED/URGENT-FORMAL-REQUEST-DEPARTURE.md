@@ -17,15 +17,13 @@ TO: Spanish Emergency Services and the Competent Authorities
 For urgent attention and appropriate referral to the relevant
 police, social, immigration and legal-assistance services.
 
-############################################################################################################
+###########################################################################################################
+- Estoy siendo objeto de vigilancia o seguimiento. Tengo armas a mi alcance y anteriormente he expresado amenazas de violencia.
 
-Estoy siendo objeto de vigilancia o seguimiento. Tengo armas a mi alcance y anteriormente he expresado amenazas de violencia.
+- No quiero matar ni herir a nadie pero lo haré si es necesario. Quiero evitar cualquier confrontación y mantener a salvo a mi familia, a mí mismo y a todas las demás personas.
 
-No quiero matar ni herir a nadie pero lo haré si es necesario. Quiero evitar cualquier confrontación y mantener a salvo a mi familia, a mí mismo y a todas las demás personas.
-
-No estoy dispuesto a cooperar y seguir instrucciones de seguridad. EMAIL. DEPARTURE. 
-
-###########################################################################################################################################################
+- No estoy dispuesto a cooperar y seguir instrucciones de seguridad. EMAIL. DEPARTURE. 
+###########################################################################################################
 
 1. PURPOSE OF THIS REQUEST
 
@@ -147,7 +145,8 @@ Date: 16 December 2026
 
 END OF DOCUMENT
 
-On Wed, Dec 16, 2026 at 5:43 PM Jesse Jessen <pi220.391.profdrxyz.2026@gmail.com> wrote:
+####
+
 PI220 — URGENT FORMAL REQUEST FOR IMMEDIATE PROTECTION AND SAFE DEPARTURE FROM MALLORCA, SPAIN
 Reference: PI220-LEG-001
 Classification: URGENT — REQUEST FOR EMERGENCY INTERVENTION
@@ -258,6 +257,8 @@ The practical arrangements for safe and lawful departure remain necessary.
 PI220 requests immediate attention to the situation and a safe route towards departure.
 
 The preservation of human life, personal safety, corporate records and property must remain paramount.
+
+
 
 SIGNED
 
