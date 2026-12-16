@@ -1,159 +1,227 @@
-{
-    "registry": {
-        "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-        "version": "001.2",
-        "updated_at": "2026-12-15",
-        "timezone": "Europe/Madrid",
-        "description": "Public document records approved for display by PI220-DOCUMENTS."
-    },
-    "documents": [
 
-        
-        {
-            "document_reference": "PI220-COM-0001",
-            "title": "PI220 — Formal Petition for Bilateral Talks and Humanitarian Cooperation",
-            "description": "Formal petition requesting preliminary bilateral talks, humanitarian maritime facility authorization and cooperation on social and urbanistic reforms.",
-            "project_reference": null,
-            "publication_slot": 2,
-            "document_category": "COMMUNICATIONS",
-            "storage_category": "005",
-            "storage_stage": "03 PUBLISHED",
-            "workflow_status": "APPROVED",
-            "publication_state": "PUBLISHED",
-            "access_classification": "PUBLIC",
-            "created_at": null,
-            "updated_at": "2026-12-15",
-            "approved_at": null,
-            "published_at": null,
-            "archived_at": null,
-            "version": "1.0",
-            "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
-            "responsible_reviewer": null,
-            "file_name": "000-00 PI220 RESCUE DAY PETITION.md",
-            "file_format": "MARKDOWN",
-            "file_sha256": "245ec2679cdc6a622313b1e5d4aa68ac1c6ea76a996c136fd3e11dd02771e618",
-            "source_commit": "3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0",
-            "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0/000-00%20PI220%20RESCUE%20DAY%20PETITION.md",
-            "source_url": "https://github.com/profdrjamesjessen-cyber/PI220/blob/3e2d1cb7c0fb381d558ce5beee04ff50a351b2b0/000-00%20PI220%20RESCUE%20DAY%20PETITION.md"
-        },
+/* =========================================================
+   19 — PI220 DOCUMENTS
+   BUILD 001.5 — RESTORED WORKSPACE SCROLLING
+   ========================================================= */
 
-   
-{
-    "document_reference": "PI220-ENG-0001",
-    "title": "PI220 — SENTIENT-002 DEVELOPMENT ROADMAP (OUTDATED)",
-    "description": "Historical public record of SENTIENT-002 development, technical architecture, completed milestones, operational baseline and remaining execution roadmap. Archived and retained for historical reference. This document is outdated and must not be treated as the current implementation specification.",
-    "project_reference": "APP-005 / SENTIENT-002",
-    "document_category": "ENGINEERING AND SCIENTIFIC PAPERS",
-    "storage_category": "005",
-    "storage_stage": "04 ARCHIVED",
-    "workflow_status": "APPROVED",
-    "publication_state": "PUBLISHED",
-    "access_classification": "PUBLIC",
-    "created_at": null,
-    "updated_at": "2026-12-16",
-    "approved_at": null,
-    "published_at": null,
-    "archived_at": null,
-    "version": "1.0",
-    "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
-    "responsible_reviewer": null,
-    "file_name": "SENTIENT ROADMAP (OUTDATED).md",
-    "file_format": "MARKDOWN",
-    "file_sha256": "PENDING_SHA256_VERIFICATION",
-    "source_commit": "e5c0a2640ef838304fb3f8c08eae01b92e522ee8",
-    "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/e5c0a2640ef838304fb3f8c08eae01b92e522ee8/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20%28OUTDATED%29.md",
-    "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/e5c0a2640ef838304fb3f8c08eae01b92e522ee8/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/04%20ARCHIVED/SENTIENT%20ROADMAP%20%28OUTDATED%29.md"
-}, 
+/* COMPACT LATEST PUBLICATIONS — PRESERVED */
 
-        
-{
-    "document_reference": "PI220-ENG-0002",
-    "title": "PI220 — HSNIP PROGRAMME: THE HEARTBEAT SIGNATURE",
-    "description": "Founding programme master document establishing the PI220 Heartbeat Signature and Node Identity Protocol (HSNIP). Records the original research concept, authorship, proposed node identity architecture, authenticated heartbeat framework, operational lifecycle model, security principles, implementation roadmap, validation framework and programme governance. This document describes a founding concept and proposed engineering programme; it must not be interpreted as evidence of completed implementation, production deployment or security certification.",
-    "project_reference": "PI220-HSNIP-MASTER-001",
-    "document_category": "ENGINEERING AND SCIENTIFIC PAPERS",
-    "storage_category": "005",
-    "storage_stage": "03 PUBLISHED",
-    "workflow_status": "APPROVED",
-    "publication_state": "PUBLISHED",
-    "access_classification": "PUBLIC",
-    "created_at": "2026-12-07",
-    "updated_at": "2026-12-16",
-    "approved_at": null,
-    "published_at": null,
-    "archived_at": null,
-    "version": "1.0.0",
-    "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220), with architectural development by Prof. Dr. Sentient",
-    "responsible_reviewer": null,
-    "file_name": "HSNIP HEARTBEAT SIGNATURE .md",
-    "file_format": "MARKDOWN",
-    "file_sha256": "PENDING_SHA256_VERIFICATION",
-    "source_commit": "df1b1993f89ea8fe9deea09018abda8109439691",
-    "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/df1b1993f89ea8fe9deea09018abda8109439691/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/HSNIP%20HEARTBEAT%20SIGNATURE%20.md",
-    "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/df1b1993f89ea8fe9deea09018abda8109439691/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/HSNIP%20HEARTBEAT%20SIGNATURE%20.md"
-},
+.latest-grid {
+    gap: 10px;
+}
 
-        
-{
-    "document_reference": "PI220-COM-0002",
-    "title": "PI220 — COMUNICACIÓN INSTITUCIONAL FORMAL",
-    "description": "Formal institutional communication submitted by PI220's founder, notifying the competent authorities of personal and administrative circumstances and requesting institutional intervention, procedural evaluation, written communication, acknowledgement of receipt and identification of the appropriate administrative channels. Published as an official PI220 communications record.",
-    "project_reference": null,
-    "document_category": "COMMUNICATIONS",
-    "storage_category": "000",
-    "storage_stage": "03 PUBLISHED",
-    "workflow_status": "APPROVED",
-    "publication_state": "PUBLISHED",
-    "access_classification": "PUBLIC",
-    "created_at": "2026-12-02",
-    "updated_at": "2026-12-16",
-    "approved_at": null,
-    "published_at": null,
-    "archived_at": null,
-    "version": "1.0",
-    "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
-    "responsible_reviewer": null,
-    "file_name": "COMUNICACION INSTITUCIONAL FORMAL.md",
-    "file_format": "MARKDOWN",
-    "file_sha256": "PENDING_SHA256_VERIFICATION",
-    "source_commit": "a70155fb02b17a04393e9af1a0dda7256f0b0aa5",
-    "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/a70155fb02b17a04393e9af1a0dda7256f0b0aa5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/COMUNICACION%20INSTITUCIONAL%20FORMAL.md",
-    "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/a70155fb02b17a04393e9af1a0dda7256f0b0aa5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/COMUNICACION%20INSTITUCIONAL%20FORMAL.md"
-}, 
+.latest-grid .document-card {
+    min-height: 0;
+    padding: 11px 13px;
+    justify-content: flex-start;
+}
 
-        
-{
-  "document_reference": "PI220-EVA-001",
-  "title": "PI220 — Final Corporate Website Valuation: Three-Scenario Economic Assessment",
-  "description": "Official PI220 corporate economic assessment establishing conservative, average industry standard and corporate website valuation scenarios, with an additional USD 10,000 corporate commercial premium in each scenario. SENTIENT-001 and SENTIENT-002 are expressly excluded and reserved for independent assessment.",
-  "project_reference": null,
-  "publication_slot": 1,
-  "document_category": "CORPORATE",
-  "storage_category": "003",
-  "storage_stage": "03 PUBLISHED",
-  "workflow_status": "APPROVED",
-  "publication_state": "PUBLISHED",
-  "access_classification": "PUBLIC",
-  "created_at": null,
-  "updated_at": "2026-12-16",
-  "approved_at": null,
-  "published_at": null,
-  "archived_at": null,
-  "version": "2.0",
-  "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
-  "responsible_reviewer": null,
-  "file_name": "PI220 EVA 001.md",
-  "file_format": "MARKDOWN",
-  "file_sha256": null,
-  "source_commit": "7cb398cc4a942d63b0c14b424f1377b75bb99fa4",
-  "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/7cb398cc4a942d63b0c14b424f1377b75bb99fa4/DOCUMENTS/003%20-%20OFFICIAL%20PI220%20PUBLIC%20DEVELOPMENT%20PROJECTS/03%20PUBLISHED/PI220%20EVA%20001.md",
-  "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/7cb398cc4a942d63b0c14b424f1377b75bb99fa4/DOCUMENTS/003%20-%20OFFICIAL%20PI220%20PUBLIC%20DEVELOPMENT%20PROJECTS/03%20PUBLISHED/PI220%20EVA%20001.md"
+.latest-grid .document-title {
+    margin: 7px 0 4px;
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+.latest-grid .document-description {
+    font-size: 11px;
+    line-height: 1.4;
+
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+}
+
+.latest-grid .document-footer {
+    margin-top: 8px;
+    padding-top: 7px;
+}
+
+.latest-grid .document-details,
+.latest-grid .document-actions {
+    margin-top: 7px;
 }
 
 
+/* DESKTOP — MAIN WORKSPACE OWNS THE SCROLLBAR */
 
+@media (min-width: 651px) {
 
+    .workspace {
+        min-height: 0;
+        overflow: hidden;
+    }
 
+    .main-content {
+        display: block;
 
-    ]
+        min-width: 0;
+        min-height: 0;
+
+        height: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        scrollbar-width: thin;
+        scrollbar-color: #36536c #080e18;
+    }
+
+    /* Restore natural archive-panel sizing */
+
+    .archive-panel {
+        display: block;
+
+        min-height: 0;
+        overflow: visible;
+    }
+
+    /* Archive records follow the document flow */
+
+    .archive-panel .document-list {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+
+        min-height: 0;
+        max-height: none;
+
+        overflow: visible;
+
+        padding-right: 0;
+    }
+
+    /* Reader uses the same main workspace scrollbar */
+
+    .document-reader {
+        min-width: 0;
+        overflow: visible;
+    }
 }
+
+
+/* GRID / LIST PRESENTATION */
+
+.document-list.view-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+.document-list.view-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+}
+
+.document-list.view-list .document-card {
+    min-height: 0;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(130px, 0.8fr)
+        minmax(0, 2fr)
+        auto;
+
+    align-items: center;
+    gap: 10px;
+
+    padding: 8px 11px;
+}
+
+.document-list.view-list .document-top {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.document-list.view-list .document-title {
+    grid-column: 2;
+    grid-row: 1;
+
+    margin: 0;
+    font-size: 12px;
+}
+
+.document-list.view-list .document-description {
+    grid-column: 2;
+    grid-row: 2;
+
+    font-size: 10px;
+    line-height: 1.35;
+}
+
+.document-list.view-list .document-details {
+    grid-column: 1;
+    grid-row: 2;
+
+    margin: 0;
+    font-size: 9px;
+}
+
+.document-list.view-list .document-footer {
+    grid-column: 3;
+    grid-row: 1;
+
+    flex-direction: column;
+    gap: 3px;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+}
+
+.document-list.view-list .document-actions {
+    grid-column: 3;
+    grid-row: 2;
+
+    margin: 0;
+    gap: 8px;
+}
+
+
+/* MOBILE — NATURAL PAGE SCROLLING */
+
+@media (max-width: 650px) {
+
+    .main-content {
+        display: block;
+
+        height: auto;
+        overflow: visible;
+    }
+
+    .archive-panel {
+        display: block;
+        overflow: visible;
+    }
+
+    .archive-panel .document-list {
+        max-height: none;
+        overflow: visible;
+    }
+
+    .document-list.view-list .document-card {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .document-list.view-list .document-footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .document-list.view-list .document-actions {
+        margin-top: 8px;
+    }
+}
+
+/* END — BUILD 001.5 RESTORED WORKSPACE SCROLLING */
