@@ -261,6 +261,50 @@
       "source_commit": "a0006df2c6c6d9d3d41e8daf3964a39b911201fc",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/a0006df2c6c6d9d3d41e8daf3964a39b911201fc/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/NON-NEGOTIABLE%20POSITION-DEPARTURE.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/a0006df2c6c6d9d3d41e8daf3964a39b911201fc/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/NON-NEGOTIABLE%20POSITION-DEPARTURE.md"
-    }
+    }, 
+    
+{
+  "document_reference": "PI220-LEG-002",
+  "title": "PI220 — Urgent Formal Request for Emergency Protection and Voluntary, Safe Departure from Spain",
+  "description": "Composite institutional document recording an urgent request for emergency protection, personal safety assessment, independent legal assistance and voluntary, lawful departure from Mallorca, Spain. The source also contains earlier institutional statements and embedded correspondence requiring separate privacy, integrity and safety review.",
+  "project_reference": null,
+  "document_category": "LEGALITIES",
+  "storage_category": "001",
+  "storage_category_name": "OFFICIAL PI220 LEGALITIES AND COMPLAINTS",
+  "storage_stage": "03 PUBLISHED",
+  "workflow_status": "PUBLISHED",
+  "publication_state": "PUBLISHED",
+  "access_classification": "PUBLIC",
+  "document_declared_classification": "URGENT — PERSONAL SAFETY AND LEGAL ASSISTANCE",
+  "review_flags": [
+    "URGENT_SAFETY_REVIEW_REQUIRED",
+    "PERSONAL_INFORMATION_PRESENT",
+    "FAMILY_INFORMATION_PRESENT",
+    "EXPLICIT_THREATS_IN_EMBEDDED_CORRESPONDENCE",
+    "FIREARM_ACCESS_DISCLOSED_IN_SOURCE",
+    "COMPOSITE_DOCUMENT_STRUCTURE",
+    "DUPLICATE_INTERNAL_REFERENCE_PI220-LEG-001",
+    "PRIVACY_REVIEW_RECOMMENDED",
+    "DOCUMENT_INTEGRITY_REVIEW_RECOMMENDED",
+    "PUBLICATION_TIMESTAMP_UNVERIFIED",
+    "SHA256_VERIFICATION_PENDING"
+  ],
+  "created_at": "2026-12-16",
+  "updated_at": null,
+  "approved_at": null,
+  "published_at": null,
+  "archived_at": null,
+  "version": null,
+  "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
+  "responsible_reviewer": null,
+  "file_name": "URGENT-FORMAL-REQUEST-DEPARTURE.md",
+  "file_path": "DOCUMENTS/001 - OFFICIAL PI220 LEGALITIES AND COMPLAINTS/03 PUBLISHED/URGENT-FORMAL-REQUEST-DEPARTURE.md",
+  "file_format": "MARKDOWN",
+  "file_sha256": null,
+  "source_commit": "9ab728fd415f87dac0460d6138047fffd8f8fc58",
+  "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/9ab728fd415f87dac0460d6138047fffd8f8fc58/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/URGENT-FORMAL-REQUEST-DEPARTURE.md",
+  "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/9ab728fd415f87dac0460d6138047fffd8f8fc58/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/URGENT-FORMAL-REQUEST-DEPARTURE.md"
+}
+
   ]
 }
