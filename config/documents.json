@@ -304,7 +304,48 @@
   "source_commit": "9ab728fd415f87dac0460d6138047fffd8f8fc58",
   "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/9ab728fd415f87dac0460d6138047fffd8f8fc58/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/URGENT-FORMAL-REQUEST-DEPARTURE.md",
   "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/9ab728fd415f87dac0460d6138047fffd8f8fc58/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/URGENT-FORMAL-REQUEST-DEPARTURE.md"
+},
+
+    
+{
+  "document_reference": "PI220-SEC-INT-001",
+  "title": "PI220 — Universal Institutional Request for Intervention",
+  "description": "Institutional request concerning personal safety, lawful departure from Spain, independent legal assistance, international institutional procedures and preservation of Parallel Industries 220. Includes an explicit disclosure of previous threats and weapons access, requiring safety and privacy review.",
+  "project_reference": null,
+  "document_category": "LEGALITIES",
+  "storage_category": "001",
+  "storage_category_name": "OFFICIAL PI220 LEGALITIES AND COMPLAINTS",
+  "storage_stage": "03 PUBLISHED",
+  "workflow_status": "PUBLISHED",
+  "publication_state": "PUBLISHED",
+  "access_classification": "PUBLIC",
+  "document_declared_classification": "Institutional Communication — Personal Safety and Corporate Continuity",
+  "review_flags": [
+    "URGENT_SAFETY_REVIEW_REQUIRED",
+    "PERSONAL_INFORMATION_REVIEW",
+    "DISCLOSURE_OF_PREVIOUS_THREATS",
+    "WEAPONS_ACCESS_DISCLOSED",
+    "PUBLICATION_PRIVACY_REVIEW_RECOMMENDED",
+    "SHA256_VERIFICATION_PENDING",
+    "EMAIL_TRANSMISSION_NOT_VERIFIED"
+  ],
+  "created_at": "2026-12-17",
+  "updated_at": null,
+  "approved_at": null,
+  "published_at": null,
+  "archived_at": null,
+  "version": "001",
+  "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
+  "responsible_reviewer": null,
+  "file_name": "UNIVERSAL INSTITUTIONAL REQUEST FOR INTERVENTION.md",
+  "file_path": "DOCUMENTS/001 - OFFICIAL PI220 LEGALITIES AND COMPLAINTS/03 PUBLISHED/UNIVERSAL INSTITUTIONAL REQUEST FOR INTERVENTION.md",
+  "file_format": "MARKDOWN",
+  "file_sha256": null,
+  "source_commit": "c34b4cab2fdba836bc6c63f837bbf6adab312a22",
+  "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/c34b4cab2fdba836bc6c63f837bbf6adab312a22/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/UNIVERSAL%20INSTITUTIONAL%20REQUEST%20FOR%20INTERVENTION.md",
+  "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/c34b4cab2fdba836bc6c63f837bbf6adab312a22/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/UNIVERSAL%20INSTITUTIONAL%20REQUEST%20FOR%20INTERVENTION.md"
 }
+
 
   ]
 }
