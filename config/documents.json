@@ -344,7 +344,51 @@
   "source_commit": "c34b4cab2fdba836bc6c63f837bbf6adab312a22",
   "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/c34b4cab2fdba836bc6c63f837bbf6adab312a22/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/UNIVERSAL%20INSTITUTIONAL%20REQUEST%20FOR%20INTERVENTION.md",
   "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/c34b4cab2fdba836bc6c63f837bbf6adab312a22/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/UNIVERSAL%20INSTITUTIONAL%20REQUEST%20FOR%20INTERVENTION.md"
+}, 
+
+    
+{
+  "document_reference": "PI220-SEC-COR-001",
+  "title": "PI220 — Official Correspondence and Requests",
+  "description": "Institutional correspondence addressed to the European Parliament Petitions Secretariat, OHCHR InfoDesk and Interpol public correspondence address. Requests guidance concerning personal safety, independent legal assistance, lawful international mobility and relocation, administrative and legal concerns, personal property and privacy, and continuity of PI220. The source states that the correspondence was forwarded; independent delivery and receipt confirmation have not been established.",
+  "project_reference": null,
+  "document_category": "LEGALITIES",
+  "storage_category": "001",
+  "storage_category_name": "OFFICIAL PI220 LEGALITIES AND COMPLAINTS",
+  "storage_stage": "03 PUBLISHED",
+  "workflow_status": "PUBLISHED",
+  "publication_state": "PUBLISHED",
+  "access_classification": "PUBLIC",
+  "document_declared_classification": "Institutional Correspondence — Personal Safety and Lawful Relocation",
+  "review_flags": [
+    "URGENT_SAFETY_REVIEW_REQUIRED",
+    "PERSONAL_INFORMATION_PRESENT",
+    "DISCLOSURE_OF_PREVIOUS_LETHAL_THREATS",
+    "WEAPONS_AND_AMMUNITION_ACCESS_DISCLOSED",
+    "INSTITUTIONAL_RECIPIENT_ADDRESSES_DISCLOSED",
+    "PUBLICATION_PRIVACY_REVIEW_RECOMMENDED",
+    "TRANSMISSION_NOT_INDEPENDENTLY_VERIFIED",
+    "RECEIPT_ACKNOWLEDGEMENT_NOT_VERIFIED",
+    "PUBLICATION_TIMESTAMP_UNVERIFIED",
+    "SHA256_VERIFICATION_PENDING"
+  ],
+  "created_at": null,
+  "updated_at": null,
+  "approved_at": null,
+  "published_at": null,
+  "archived_at": null,
+  "version": null,
+  "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220)",
+  "responsible_reviewer": null,
+  "file_name": "OFFICIAL CORRESPONDENCE AND REQUESTS.md",
+  "file_path": "DOCUMENTS/001 - OFFICIAL PI220 LEGALITIES AND COMPLAINTS/03 PUBLISHED/OFFICIAL CORRESPONDENCE AND REQUESTS.md",
+  "file_format": "MARKDOWN",
+  "file_sha256": null,
+  "source_commit": "b5bbc198b7c8dd8f0f7f1021a531bc9d8fcfe825",
+  "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/b5bbc198b7c8dd8f0f7f1021a531bc9d8fcfe825/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/OFFICIAL%20CORRESPONDENCE%20AND%20REQUESTS.md",
+  "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/b5bbc198b7c8dd8f0f7f1021a531bc9d8fcfe825/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/OFFICIAL%20CORRESPONDENCE%20AND%20REQUESTS.md"
 }
+
 
 
   ]
