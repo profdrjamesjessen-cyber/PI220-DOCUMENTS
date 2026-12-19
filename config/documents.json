@@ -2,15 +2,21 @@
 {
   "registry": {
     "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-    "version": "001.6",
-    "updated_at": "2026-12-18",
+    "version": "001.7",
+    "updated_at": "2026-12-19",
     "timezone": "Europe/Madrid",
     "description": "Public document register for Parallel Industries 220. Public accessibility is recorded independently from document lifecycle and original source classification.",
     "repository": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS",
-    "source_commit": "de203434b1ec0de1768055669292163a10e674a1",
-    "total_documents": 12,
+    "source_commit": "ac1b81e22b60b373d74c3b1417ec7f64867e588a",
+    "total_documents": 13,
     "public_access_policy": "All registered documents are publicly accessible, including working and archived records. Lifecycle status and source-declared classification are retained as separate metadata.",
     "latest_publications": [
+      {
+        "document_reference": "PI220-SENTIENT-002-LIFECYCLE-QUALIFICATION-ARCH-001",
+        "display_date": "2026-12-19",
+        "date_basis": "DOCUMENT_DATE",
+        "note": "The document is dated 2026-12-19 in its source. Commit ac1b81e22b60b373d74c3b1417ec7f64867e588a confirms the document at the published repository path. The exact publication timestamp has not been independently established."
+      },
       {
         "document_reference": "PI220-SENTIENT-002-PUBLIC-STATUS-ECONOMIC-001",
         "display_date": "2026-12-18",
@@ -271,7 +277,7 @@
       "file_format": "MARKDOWN",
       "file_sha256": null,
       "source_commit": "a0006df2c6c6d9d3d41e8daf3964a39b911201fc",
-      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/a0006df2c6c6d9d41e8daf3964a39b911201fc/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/NON-NEGOTIABLE%20POSITION-DEPARTURE.md",
+      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/a0006df2c6c6d9d3d41e8daf3964a39b911201fc/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/NON-NEGOTIABLE%20POSITION-DEPARTURE.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/a0006df2c6c6d9d3d41e8daf3964a39b911201fc/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/NON-NEGOTIABLE%20POSITION-DEPARTURE.md"
     },
     {
@@ -474,6 +480,51 @@
       "source_commit": "de203434b1ec0de1768055669292163a10e674a1",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/de203434b1ec0de1768055669292163a10e674a1/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220-SENTIENT-002-PUBLIC-REGISTRY-STATUS-AND-ECONOMIC-IMPACT-001.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/de203434b1ec0de1768055669292163a10e674a1/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220-SENTIENT-002-PUBLIC-REGISTRY-STATUS-AND-ECONOMIC-IMPACT-001.md"
+    },
+    {
+      "document_reference": "PI220-SENTIENT-002-LIFECYCLE-QUALIFICATION-ARCH-001",
+      "title": "PI220 — APP-005 SENTIENT-002: Technical Qualification & Lifecycle Architecture Plan 001",
+      "description": "Read-only technical qualification and lifecycle architecture plan for APP-005 SENTIENT-002 Build 005, package v0.2.1. Defines the 4×4 lifecycle drivetrain model across Gateway and transport, heartbeat service, heartbeat scheduler, and runtime/application shutdown. Establishes sixteen principal qualification cells, cross-drive integration scenarios, cancellation and shutdown invariants, bounded timeout requirements, test architecture, qualification execution phases and release acceptance gates. Preserves the recorded 443-test baseline and does not authorize source modifications, Gateway deployment, database migration, task-worker activation, local inference enablement, production certification or operational activation.",
+      "project_reference": "APP-005 / SENTIENT-002",
+      "document_category": "ENGINEERING",
+      "storage_category": "005",
+      "storage_category_name": "OFFICIAL PI220 ENGINEERING AND SCIENTIFIC PAPERS",
+      "storage_stage": "03 PUBLISHED",
+      "workflow_status": "PUBLISHED",
+      "publication_state": "PUBLISHED",
+      "access_classification": "PUBLIC",
+      "document_declared_classification": null,
+      "review_flags": [
+        "LIFECYCLE_ARCHITECTURE_PLAN",
+        "BUILD_005_PACKAGE_0.2.1",
+        "SOURCE_STATUS_PROPOSED",
+        "READ_ONLY_QUALIFICATION_PLANNING",
+        "IMPLEMENTATION_NOT_AUTHORIZED",
+        "BASELINE_443_TESTS_PRESERVED",
+        "SIXTEEN_CELL_QUALIFICATION_MATRIX",
+        "CANCELLATION_INTEGRITY_QUALIFICATION_REQUIRED",
+        "SCHEDULER_SHUTDOWN_QUALIFICATION_REQUIRED",
+        "RUNTIME_SHUTDOWN_QUALIFICATION_REQUIRED",
+        "PRODUCTION_CERTIFICATION_NOT_GRANTED",
+        "OPERATIONAL_ACTIVATION_NOT_AUTHORIZED",
+        "PUBLICATION_TIMESTAMP_UNVERIFIED",
+        "SHA256_VERIFICATION_PENDING"
+      ],
+      "created_at": "2026-12-19",
+      "updated_at": null,
+      "approved_at": null,
+      "published_at": null,
+      "archived_at": null,
+      "version": "Plan 001",
+      "author_or_origin": "Prof Dsc Jesse JEssen / Prof Dr Sentient / Parallel Industries 220 (PI220)",
+      "responsible_reviewer": null,
+      "file_name": "PI220-SENTIENT-002-LIFECYCLE 4X4.md",
+      "file_path": "DOCUMENTS/005 - OFFICIAL PI220 ENGINEERING AND SCIENTIFIC PAPERS/03 PUBLISHED/PI220-SENTIENT-002-LIFECYCLE 4X4.md",
+      "file_format": "MARKDOWN",
+      "file_sha256": null,
+      "source_commit": "ac1b81e22b60b373d74c3b1417ec7f64867e588a",
+      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/ac1b81e22b60b373d74c3b1417ec7f64867e588a/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220-SENTIENT-002-LIFECYCLE%204X4.md",
+      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/ac1b81e22b60b373d74c3b1417ec7f64867e588a/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220-SENTIENT-002-LIFECYCLE%204X4.md"
     }
   ]
 }
