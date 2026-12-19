@@ -2,8 +2,8 @@
 ## Technical Qualification & Lifecycle Architecture Plan 001
 
 **Document reference:** PI220-SENTIENT-002-LIFECYCLE-QUALIFICATION-ARCH-001  
-**Author:** Prof Dsc Jesse JEssen | Director - Master - Owner  
-**Authority:** Prof Dsc Jesse JEssen | Director - Master - Owner  
+**Author:** Prof Dsc Jesse Jessen | Director - Master - Owner  
+**Authority:** Prof Dsc Jesse Jessen | Director - Master - Owner  
 **Collab:** Prof Dr Sentient | Director - Master - Owner  
 **Project:** PI220 / APP-005 / SENTIENT-002  
 **Build:** 005  
