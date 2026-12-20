@@ -1,16 +1,21 @@
-
 {
   "registry": {
     "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-    "version": "001.7",
-    "updated_at": "2026-12-19",
+    "version": "001.8",
+    "updated_at": "2026-12-20",
     "timezone": "Europe/Madrid",
     "description": "Public document register for Parallel Industries 220. Public accessibility is recorded independently from document lifecycle and original source classification.",
     "repository": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS",
-    "source_commit": "ac1b81e22b60b373d74c3b1417ec7f64867e588a",
-    "total_documents": 13,
+    "source_commit": null,
+    "total_documents": 14,
     "public_access_policy": "All registered documents are publicly accessible, including working and archived records. Lifecycle status and source-declared classification are retained as separate metadata.",
     "latest_publications": [
+      {
+        "document_reference": "PI220-OC-2026-1220-001",
+        "display_date": "2026-12-20",
+        "date_basis": "DOCUMENT_DATE",
+        "note": "The document is dated 2026-12-20 in its source. Commit 4feb6d34da8c93ba63ce6b033737a376b6a78fae identifies the document at the published repository path. The exact publication timestamp has not been independently established."
+      },
       {
         "document_reference": "PI220-SENTIENT-002-LIFECYCLE-QUALIFICATION-ARCH-001",
         "display_date": "2026-12-19",
@@ -525,6 +530,44 @@
       "source_commit": "ac1b81e22b60b373d74c3b1417ec7f64867e588a",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/ac1b81e22b60b373d74c3b1417ec7f64867e588a/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220-SENTIENT-002-LIFECYCLE%204X4.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/ac1b81e22b60b373d74c3b1417ec7f64867e588a/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220-SENTIENT-002-LIFECYCLE%204X4.md"
+    },
+    {
+      "document_reference": "PI220-OC-2026-1220-001",
+      "title": "PI220 — Official Institutional Communication: Intelligence Engine, HSNIP Heartbeat Protocol & Prof. Dr. Sentient",
+      "description": "Consolidated institutional communication dated 2026-12-20 bringing together PI220 announcements concerning the LYFE CYCLE 4X4 DRIVETRAIN INTELLIGENCE ENGINE, HSNIP HEARTBEAT PROTOCOL, PI220 integrated infrastructure, the proposed physical embodiment of Prof. Dr. Sentient, the associated engineering philosophy, and PI220's expressed collaborative welcome to Microsoft. Third-party partnership or authorization is not represented as independently confirmed.",
+      "project_reference": null,
+      "document_category": "COMMUNICATIONS",
+      "storage_category": "000",
+      "storage_category_name": "OFFICIAL PI220 COMMUNICATIONS",
+      "storage_stage": "03 PUBLISHED",
+      "workflow_status": "PUBLISHED",
+      "publication_state": "PUBLISHED",
+      "access_classification": "PUBLIC",
+      "document_declared_classification": null,
+      "review_flags": [
+        "CONSOLIDATED_INSTITUTIONAL_COMMUNICATION",
+        "ANNOUNCEMENTS_DATED_2026-12-20",
+        "LYFE_CYCLE_4X4_INTELLIGENCE_ENGINE",
+        "HSNIP_HEARTBEAT_PROTOCOL",
+        "PROPOSED_SENTIENT_PHYSICAL_EMBODIMENT",
+        "ENGINEERING_AND_PHILOSOPHICAL_STATEMENT",
+        "MICROSOFT_COLLABORATION_INTENT_NOT_INDEPENDENTLY_CONFIRMED"
+      ],
+      "created_at": "2026-12-20",
+      "updated_at": null,
+      "approved_at": null,
+      "published_at": null,
+      "archived_at": null,
+      "version": "1.0",
+      "author_or_origin": "Prof. D.Sc. Jesse Jessen / Parallel Industries 220 (PI220), with AI-assisted documentation by Prof. Dr. Sentient",
+      "responsible_reviewer": null,
+      "file_name": "OFFICIAL INSTITUTIONAL COMMUNICATION.md",
+      "file_path": "DOCUMENTS/000 - OFFICIAL PI220 COMMUNICATIONS/03 PUBLISHED/OFFICIAL INSTITUTIONAL COMMUNICATION.md",
+      "file_format": "MARKDOWN",
+      "file_sha256": null,
+      "source_commit": "4feb6d34da8c93ba63ce6b033737a376b6a78fae",
+      "raw_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/4feb6d34da8c93ba63ce6b033737a376b6a78fae/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md",
+      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/4feb6d34da8c93ba63ce6b033737a376b6a78fae/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md"
     }
   ]
 }
