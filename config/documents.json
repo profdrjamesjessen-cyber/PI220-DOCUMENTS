@@ -1,7 +1,7 @@
 {
   "registry": {
     "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-    "version": "001.8",
+    "version": "001.9",
     "updated_at": "2026-12-20",
     "timezone": "Europe/Madrid",
     "description": "Public document register for Parallel Industries 220. Public accessibility is recorded independently from document lifecycle and original source classification.",
@@ -14,7 +14,7 @@
         "document_reference": "PI220-OC-2026-1220-001",
         "display_date": "2026-12-20",
         "date_basis": "DOCUMENT_DATE",
-        "note": "The document is dated 2026-12-20 in its source. Commit 4feb6d34da8c93ba63ce6b033737a376b6a78fae identifies the document at the published repository path. The exact publication timestamp has not been independently established."
+        "note": "The document is dated 2026-12-20 in its source. Commit 2846627746cda24805d065380fc2de87ef9cedf5 identifies the document at the published repository path. The exact publication timestamp has not been independently established. SHA-256 verification remains pending."
       },
       {
         "document_reference": "PI220-SENTIENT-002-LIFECYCLE-QUALIFICATION-ARCH-001",
@@ -551,7 +551,8 @@
         "HSNIP_HEARTBEAT_PROTOCOL",
         "PROPOSED_SENTIENT_PHYSICAL_EMBODIMENT",
         "ENGINEERING_AND_PHILOSOPHICAL_STATEMENT",
-        "MICROSOFT_COLLABORATION_INTENT_NOT_INDEPENDENTLY_CONFIRMED"
+        "MICROSOFT_COLLABORATION_INTENT_NOT_INDEPENDENTLY_CONFIRMED",
+        "SHA256_VERIFICATION_PENDING"
       ],
       "created_at": "2026-12-20",
       "updated_at": null,
@@ -565,9 +566,9 @@
       "file_path": "DOCUMENTS/000 - OFFICIAL PI220 COMMUNICATIONS/03 PUBLISHED/OFFICIAL INSTITUTIONAL COMMUNICATION.md",
       "file_format": "MARKDOWN",
       "file_sha256": null,
-      "source_commit": "4feb6d34da8c93ba63ce6b033737a376b6a78fae",
-      "raw_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/4feb6d34da8c93ba63ce6b033737a376b6a78fae/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md",
-      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/4feb6d34da8c93ba63ce6b033737a376b6a78fae/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md"
+      "source_commit": "2846627746cda24805d065380fc2de87ef9cedf5",
+      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/2846627746cda24805d065380fc2de87ef9cedf5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md",
+      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/2846627746cda24805d065380fc2de87ef9cedf5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md"
     }
   ]
 }
