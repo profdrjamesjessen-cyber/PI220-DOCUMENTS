@@ -1,15 +1,21 @@
 {
   "registry": {
     "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-    "version": "001.9",
-    "updated_at": "2026-12-20",
+    "version": "001.10",
+    "updated_at": "2026-12-21",
     "timezone": "Europe/Madrid",
     "description": "Public document register for Parallel Industries 220. Public accessibility is recorded independently from document lifecycle and original source classification.",
     "repository": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS",
     "source_commit": null,
-    "total_documents": 14,
+    "total_documents": 15,
     "public_access_policy": "All registered documents are publicly accessible, including working and archived records. Lifecycle status and source-declared classification are retained as separate metadata.",
     "latest_publications": [
+      {
+        "document_reference": "PI220-APC-001",
+        "display_date": "2026-12-21",
+        "date_basis": "DOCUMENT_DATE",
+        "note": "Document source retrieved from the supplied commit-pinned GitHub URL. SHA-256 is recorded in the document entry. Repository publication timestamp is not independently established by this utility."
+      },
       {
         "document_reference": "PI220-OC-2026-1220-001",
         "display_date": "2026-12-20",
@@ -569,6 +575,36 @@
       "source_commit": "2846627746cda24805d065380fc2de87ef9cedf5",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/2846627746cda24805d065380fc2de87ef9cedf5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/2846627746cda24805d065380fc2de87ef9cedf5/DOCUMENTS/000%20-%20OFFICIAL%20PI220%20COMMUNICATIONS/03%20PUBLISHED/OFFICIAL%20INSTITUTIONAL%20COMMUNICATION.md"
+    },
+    {
+      "document_reference": "PI220-APC-001",
+      "title": "PI220 APC NETWORK",
+      "description": "PI220 APC NETWORK",
+      "project_reference": null,
+      "document_category": "GENERAL",
+      "storage_category": "005",
+      "storage_category_name": "ENGINEERING AND SCIENTIFIC PAPERS",
+      "storage_stage": "03 PUBLISHED",
+      "workflow_status": "PUBLISHED",
+      "publication_state": "PUBLISHED",
+      "access_classification": "PUBLIC",
+      "document_declared_classification": null,
+      "review_flags": [],
+      "created_at": "2026-12-21",
+      "updated_at": null,
+      "approved_at": null,
+      "published_at": null,
+      "archived_at": null,
+      "version": "1.0",
+      "author_or_origin": "PROF DSC JESSE JESSEN",
+      "responsible_reviewer": null,
+      "file_name": "PI220 APC NETWORK .md",
+      "file_path": "DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220%20APC%20NETWORK%20.md",
+      "file_format": "MARKDOWN",
+      "file_sha256": "a872853771edfaef78efcf0560c04895d50e23003f7f0a9465928f36dcb2dbe8",
+      "source_commit": "d4fd9c924e9c3237761271315c2146839317cd04",
+      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/d4fd9c924e9c3237761271315c2146839317cd04/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220%20APC%20NETWORK%20.md",
+      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/d4fd9c924e9c3237761271315c2146839317cd04/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220%20APC%20NETWORK%20.md"
     }
   ]
 }
