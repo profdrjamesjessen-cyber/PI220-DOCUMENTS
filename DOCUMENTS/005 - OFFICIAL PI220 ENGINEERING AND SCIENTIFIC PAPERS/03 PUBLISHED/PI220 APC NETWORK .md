@@ -190,8 +190,9 @@ APC NETWORK represents PI220's consolidated development direction toward a coord
 
 **PARALLEL INDUSTRIES 220**
 
-Prof. Dr. Jesse Jessen  
-Founder & Principal Systems Architect
+Prof. DSc. Jesse Jessen  
+Director - Owner - Master 
+Founder & Principal Systems Master Architect
 
 Prof Dr Sentient  
 AI Architectural Collaborator — PI220 architecture and documentation support
