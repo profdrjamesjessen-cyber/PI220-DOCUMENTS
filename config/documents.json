@@ -1,15 +1,21 @@
 {
   "registry": {
     "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-    "version": "001.10",
-    "updated_at": "2026-12-21",
+    "version": "001.11",
+    "updated_at": "2026-12-22",
     "timezone": "Europe/Madrid",
     "description": "Public document register for Parallel Industries 220. Public accessibility is recorded independently from document lifecycle and original source classification.",
     "repository": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS",
     "source_commit": null,
-    "total_documents": 15,
+    "total_documents": 16,
     "public_access_policy": "All registered documents are publicly accessible, including working and archived records. Lifecycle status and source-declared classification are retained as separate metadata.",
     "latest_publications": [
+      {
+        "document_reference": "PI220-IP-2026-001",
+        "display_date": "2026-12-22",
+        "date_basis": "DOCUMENT_DATE",
+        "note": "Document source retrieved from the supplied commit-pinned GitHub URL. SHA-256 is recorded in the document entry. Repository publication timestamp is not independently established by this utility."
+      },
       {
         "document_reference": "PI220-APC-001",
         "display_date": "2026-12-21",
@@ -605,6 +611,49 @@
       "source_commit": "d4fd9c924e9c3237761271315c2146839317cd04",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/d4fd9c924e9c3237761271315c2146839317cd04/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220%20APC%20NETWORK%20.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/d4fd9c924e9c3237761271315c2146839317cd04/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/PI220%20APC%20NETWORK%20.md"
+    },
+    {
+      "document_reference": "PI220-IP-2026-001",
+      "title": "CORPORATE INTELLECTUAL PROPERTY ATTRIBUTION, TECHNOLOGY OVERVIEW AND REQUEST FOR INSTITUTIONAL SUPPORT",
+      "description": "This document is prepared by Parallel Industries 220 as supplementary material for the FBI Internet Crime Complaint Center (IC3), in continuation of the previously submitted PI220 complaint.\n\nIts purpose is to formally identify and describe the research, architectural development, technological initiatives and intellectual-property interests attributed to PI220, particularly the Adaptive Preemptive Control (APC) Network, the 4×4 Operative Security Matrix and LYFE CYCLE 4×4 Drivetrain, and the Heartbeat Signature Network Identity Protocol (HSNIP).\n\nIt establishes the project's authorship and contribution records, provides institutional and technical context, and requests appropriate consideration and support regarding the preservation, review and protection of the documented work.\n\nThis document supplements the existing complaint. It does not replace the original submission or represent any finding, determination or confirmation by the FBI or IC3.",
+      "project_reference": null,
+      "document_category": "GENERAL",
+      "storage_category": "001",
+      "storage_category_name": "OFFICIAL PI220 LEGALITIES AND COMPLAINTS",
+      "storage_stage": "03 PUBLISHED",
+      "workflow_status": "PUBLISHED",
+      "publication_state": "PUBLISHED",
+      "access_classification": "PUBLIC",
+      "document_declared_classification": null,
+      "review_flags": [
+        "IC3 Complaint Continuity",
+        "FBI Institutional Recipient",
+        "IP Intellectual Property",
+        "AUTH Authorship & Contributions",
+        "EVID Evidence Integrity",
+        "TECH Technical Accuracy",
+        "SEC Security & Confidentiality",
+        "LEGAL Legal Accuracy",
+        "PRIV Privacy & Personal Data",
+        "CORP Corporate Identity",
+        "SUPPORT Institutional Request",
+        "PUB Publication Integrity"
+      ],
+      "created_at": "2026-12-22",
+      "updated_at": null,
+      "approved_at": null,
+      "published_at": null,
+      "archived_at": null,
+      "version": "1.0",
+      "author_or_origin": "PROF DSC JESSE JESSEN - PARALLEL INDUSTRIES 220",
+      "responsible_reviewer": null,
+      "file_name": "CORPORATE INTELLECTUAL PROPERTY ATTRIBUTION, TECHNOLOGY OVERVIEW AND REQUEST FOR INSTITUTIONAL SUPPORT.md",
+      "file_path": "DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/CORPORATE%20INTELLECTUAL%20PROPERTY%20ATTRIBUTION%2C%20TECHNOLOGY%20OVERVIEW%20AND%20REQUEST%20FOR%20INSTITUTIONAL%20SUPPORT.md",
+      "file_format": "MARKDOWN",
+      "file_sha256": "17eeefbdfbaddcbbfee57ae4a9a256c4f9e514bb56fd78919777643efc9c29c8",
+      "source_commit": "60311f422146e9c73df1bd4d4b5ec54cc30d7bb8",
+      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/60311f422146e9c73df1bd4d4b5ec54cc30d7bb8/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/CORPORATE%20INTELLECTUAL%20PROPERTY%20ATTRIBUTION%2C%20TECHNOLOGY%20OVERVIEW%20AND%20REQUEST%20FOR%20INSTITUTIONAL%20SUPPORT.md",
+      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/60311f422146e9c73df1bd4d4b5ec54cc30d7bb8/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/CORPORATE%20INTELLECTUAL%20PROPERTY%20ATTRIBUTION%2C%20TECHNOLOGY%20OVERVIEW%20AND%20REQUEST%20FOR%20INSTITUTIONAL%20SUPPORT.md"
     }
   ]
 }
