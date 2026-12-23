@@ -4,15 +4,10 @@
 
 **Proposed document ID:** PI220-DOCUMENTS-MILESTONE-APP005-SENTIENT-002-BUILD-008  
 **Record date:** 2026-12-23  
-
 **Registration status:** PUBLISHED
-
-**AUTHOR** PROF DSC JESSE JESSEN - DIRECTOR - OWNER - MASTER ARCHITECT. PARALLEL INDUDSTRIES 220 (C) CORPORATION. 
-
+**AUTHOR:** PROF DSC JESSE JESSEN - DIRECTOR - OWNER - MASTER ARCHITECT. PARALLEL INDUDSTRIES 220 (C) CORPORATION. 
 **Project:** PI220 APP-005 SENTIENT-002  
-
 **Build milestone:** 008 
-
 **Package version:** 0.2.1
 
 ## 1. Publication-ready milestone announcement
