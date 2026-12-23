@@ -1,15 +1,21 @@
 {
   "registry": {
     "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-    "version": "001.11",
-    "updated_at": "2026-12-22",
+    "version": "001.12",
+    "updated_at": "2026-12-23",
     "timezone": "Europe/Madrid",
     "description": "Public document register for Parallel Industries 220. Public accessibility is recorded independently from document lifecycle and original source classification.",
     "repository": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS",
     "source_commit": null,
-    "total_documents": 16,
+    "total_documents": 17,
     "public_access_policy": "All registered documents are publicly accessible, including working and archived records. Lifecycle status and source-declared classification are retained as separate metadata.",
     "latest_publications": [
+      {
+        "document_reference": "PI220-DOCUMENTS-MILESTONE-APP05-SENTIENT-002-BUILD-008",
+        "display_date": "2026-12-23",
+        "date_basis": "DOCUMENT_DATE",
+        "note": "Document source retrieved from the supplied commit-pinned GitHub URL. SHA-256 is recorded in the document entry. Repository publication timestamp is not independently established by this utility."
+      },
       {
         "document_reference": "PI220-IP-2026-001",
         "display_date": "2026-12-22",
@@ -654,6 +660,57 @@
       "source_commit": "60311f422146e9c73df1bd4d4b5ec54cc30d7bb8",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/60311f422146e9c73df1bd4d4b5ec54cc30d7bb8/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/CORPORATE%20INTELLECTUAL%20PROPERTY%20ATTRIBUTION%2C%20TECHNOLOGY%20OVERVIEW%20AND%20REQUEST%20FOR%20INSTITUTIONAL%20SUPPORT.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/60311f422146e9c73df1bd4d4b5ec54cc30d7bb8/DOCUMENTS/001%20-%20OFFICIAL%20PI220%20LEGALITIES%20AND%20COMPLAINTS/03%20PUBLISHED/CORPORATE%20INTELLECTUAL%20PROPERTY%20ATTRIBUTION%2C%20TECHNOLOGY%20OVERVIEW%20AND%20REQUEST%20FOR%20INSTITUTIONAL%20SUPPORT.md"
+    },
+    {
+      "document_reference": "PI220-DOCUMENTS-MILESTONE-APP05-SENTIENT-002-BUILD-008",
+      "title": "04 PI220 DOCUMENTS MILESTONE ANNOUNCEMENT 008",
+      "description": "PI220 records a significant engineering qualification milestone for the SENTIENT-002 project, identified as BUILD 008.\n\nThe operator-reported Test Suite 008 aggregate qualification result is:\n\n- 466 tests executed\n- 454 passed\n- 12 expected security denials, counted separately from passes\n- 0 failed\n- 0 not verified\n- Qualification disposition: `TESTS CLEARED`",
+      "project_reference": null,
+      "document_category": "GENERAL",
+      "storage_category": "005",
+      "storage_category_name": "OFFICIAL PI220 ENGINEERING AND SCIENTIFIC PAPERS",
+      "storage_stage": "03 PUBLISHED",
+      "workflow_status": "PUBLISHED",
+      "publication_state": "PUBLISHED",
+      "access_classification": "PUBLIC",
+      "document_declared_classification": null,
+      "review_flags": [
+        "\"BUILD_008_MILESTONE\"",
+        "\"PACKAGE_VERSION_0.2.1\"",
+        "\"TEST_SUITE_008_QUALIFICATION_CLEARED\"",
+        "\"466_TESTS_RECORDED\"",
+        "\"454_PASSED\"",
+        "\"12_EXPECTED_DENIALS\"",
+        "\"ZERO_FAILURES\"",
+        "\"ZERO_NOT_VERIFIED\"",
+        "\"USER_REPORTED_TEST_EXECUTION\"",
+        "\"RUNTIME_VERSION_CONFIRMATION_PENDING\"",
+        "\"MASTER_DOCUMENTATION_REVISION_008\"",
+        "\"MASTER_FILE_INVENTORY_REVISION_008\"",
+        "\"ENGINEERING_QUALIFICATION_MILESTONE\"",
+        "\"OPERATIONAL_ACCEPTANCE_PENDING\"",
+        "\"PRODUCTION_CERTIFICATION_NOT_GRANTED\"",
+        "\"PRODUCTION_READINESS_NOT_ESTABLISHED\"",
+        "\"OPERATIONAL_ACTIVATION_NOT_AUTHORIZED\"",
+        "\"GATEWAY_OPERATIONS_DEFAULT_DENY\"",
+        "\"TASK_EXECUTION_NOT_ACTIVATED\"",
+        "\"DOCUMENT_REGISTRATION_PENDING\""
+      ],
+      "created_at": "2026-12-23",
+      "updated_at": null,
+      "approved_at": null,
+      "published_at": null,
+      "archived_at": null,
+      "version": "1.0",
+      "author_or_origin": "PROF DSC JESSE JESSEN",
+      "responsible_reviewer": null,
+      "file_name": "04-PI220-DOCUMENTS-MILESTONE-ANNOUNCEMENT-008.md",
+      "file_path": "DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/04-PI220-DOCUMENTS-MILESTONE-ANNOUNCEMENT-008.md",
+      "file_format": "MARKDOWN",
+      "file_sha256": "c84d031d5878de869bc8c1e2dfcba20b1bdece0168e5c0671d1eab09cce249ad",
+      "source_commit": "39ce376512eb03357c5f72e7c40db3d17769d355",
+      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/39ce376512eb03357c5f72e7c40db3d17769d355/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/04-PI220-DOCUMENTS-MILESTONE-ANNOUNCEMENT-008.md",
+      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/39ce376512eb03357c5f72e7c40db3d17769d355/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/04-PI220-DOCUMENTS-MILESTONE-ANNOUNCEMENT-008.md"
     }
   ]
 }
