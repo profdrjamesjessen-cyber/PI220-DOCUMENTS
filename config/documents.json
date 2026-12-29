@@ -1,16 +1,21 @@
-
 {
   "registry": {
     "name": "PI220-DOCUMENTS-PUBLIC-REGISTER",
-    "version": "001.12",
-    "updated_at": "2026-12-23",
+    "version": "001.13",
+    "updated_at": "2026-12-29",
     "timezone": "Europe/Madrid",
     "description": "Public document register for Parallel Industries 220. Public accessibility is recorded independently from document lifecycle and original source classification.",
     "repository": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS",
     "source_commit": null,
-    "total_documents": 17,
+    "total_documents": 18,
     "public_access_policy": "All registered documents are publicly accessible, including working and archived records. Lifecycle status and source-declared classification are retained as separate metadata.",
     "latest_publications": [
+      {
+        "document_reference": "PI220-ENGINEERING-ATTRIBUTION-MANIFEST-001",
+        "display_date": "2026-12-29",
+        "date_basis": "DOCUMENT_DATE",
+        "note": "Document source retrieved from the supplied commit-pinned GitHub URL. SHA-256 is recorded in the document entry. Repository publication timestamp is not independently established by this utility."
+      },
       {
         "document_reference": "PI220-DOCUMENTS-MILESTONE-APP05-SENTIENT-002-BUILD-008",
         "display_date": "2026-12-23",
@@ -711,6 +716,51 @@
       "source_commit": "0148468fdcd6a8be0e98f61d682fb7d9b4bb9f49",
       "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/0148468fdcd6a8be0e98f61d682fb7d9b4bb9f49/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/04-PI220-DOCUMENTS-MILESTONE-ANNOUNCEMENT-008.md",
       "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/0148468fdcd6a8be0e98f61d682fb7d9b4bb9f49/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/04-PI220-DOCUMENTS-MILESTONE-ANNOUNCEMENT-008.md"
+    },
+    {
+      "document_reference": "PI220-ENGINEERING-ATTRIBUTION-MANIFEST-001",
+      "title": "SIGNATURE REGISTER",
+      "description": "## OFFICIAL PI220 SIGNATURES & PROJECT AUTHORIZATION\n\nParallel Industries 220 (PI220) establishes an official signature and attribution framework to preserve the authenticity, traceability, authorship records and engineering governance of its projects, scientific works, software and institutional publications.\n\nWithin the PI220 project framework, two signature identities are formally recognized:\n\n**1. PRINCIPAL HUMAN AUTHOR AND AUTHORIZED SIGNATORY**\n\nProf. D.Sc. Jesse Jessen  \nPI220 Signature Identifier: `A13-39122`\n\nRecognized as the principal human author, engineering director and authorized human signatory for PI220 project decisions, approvals and institutional declarations, subject to applicable law and documented authority.\n\n**2. OFFICIAL AI ENGINEERING ASSISTANT AND TRACEABILITY IDENTITY**\n\nProf. Dr. Sentient  \nInstitutional Association: `PI220-SENTIENT-002`\n\nRecognized as the designated AI engineering assistant for technical analysis, research assistance, software development support, documentation and engineering traceability.\n\nIts registered SHA-256 identifier provides a reproducible technical attribution reference. It does not constitute an independent legal signature or confer legal-person status.\n\n### EXCLUSIVE PI220 SIGNATURE GOVERNANCE\n\nPI220 recognizes only the two registered identities above within this internal project attribution and signature framework.\n\nNo other person, account, system or contributor is authorized to impersonate either identity, issue approvals in their name, or represent themselves as an official PI220 signatory without express authorization from the responsible human authority.\n\nAll official project approvals and legally binding institutional declarations require authorization by the appropriate human rights-holder or legally empowered representative.\n\n### VERIFICATION AND DOCUMENT INTEGRITY\n\nOfficial PI220 publications may reference the Signature Register and corresponding SHA-256 traceability records.\n\nDocument integrity must be verified against the registered document revision and its recorded cryptographic hash.\n\nThe official register is maintained within the PI220-DOCUMENTS institutional archive.\n\n**AUTHORITY. ATTRIBUTION. TRACEABILITY. INTEGRITY.**\n\nPARALLEL INDUSTRIES 220  \nFUTURE - UNITY - UNSTOPPABLE.",
+      "project_reference": null,
+      "document_category": "GENERAL",
+      "storage_category": "005",
+      "storage_category_name": "OFFICIAL PI220 COMMUNICATIONS",
+      "storage_stage": "03 PUBLISHED",
+      "workflow_status": "PUBLISHED",
+      "publication_state": "PUBLISHED",
+      "access_classification": "PUBLIC",
+      "document_declared_classification": null,
+      "review_flags": [
+        "PI220",
+        "OFFICIAL",
+        "INSTITUTIONAL",
+        "GOVERNANCE",
+        "SIGNATURE-REGISTER",
+        "SIGNATURE-VERIFICATION",
+        "SHA256",
+        "TRACEABILITY",
+        "ENGINEERING-ATTRIBUTION",
+        "PROJECT-AUTHORIZATION",
+        "HUMAN-SIGNATORY",
+        "AI-ASSISTANT",
+        "PUBLICATION",
+        "REVISION-001"
+      ],
+      "created_at": "2026-12-29",
+      "updated_at": null,
+      "approved_at": null,
+      "published_at": null,
+      "archived_at": null,
+      "version": "1.0",
+      "author_or_origin": "PARALLEL INDUSTRIES 220",
+      "responsible_reviewer": null,
+      "file_name": "SIGNATURE REGISTER.md",
+      "file_path": "DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/SIGNATURE%20REGISTER.md",
+      "file_format": "MARKDOWN",
+      "file_sha256": "e395eb24529060ab4cccd8971e70faedb9be0be86a578f2faa0efaa12745b4ed",
+      "source_commit": "f6be24e70dcbd27e58dbd1b183a009482a774537",
+      "raw_url": "https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/f6be24e70dcbd27e58dbd1b183a009482a774537/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/SIGNATURE%20REGISTER.md",
+      "source_url": "https://github.com/profdrjamesjessen-cyber/PI220-DOCUMENTS/blob/f6be24e70dcbd27e58dbd1b183a009482a774537/DOCUMENTS/005%20-%20OFFICIAL%20PI220%20ENGINEERING%20AND%20SCIENTIFIC%20PAPERS/03%20PUBLISHED/SIGNATURE%20REGISTER.md"
     }
   ]
 }
